@@ -26,3 +26,7 @@ create policy "read players" on public.players for select to anon using (true);
 create policy "join league" on public.players for insert to anon with check (true);
 create policy "read picks" on public.picks for select to anon using (true);
 create policy "record pick" on public.picks for insert to anon with check (day >= current_date - 1);
+
+-- Newer Supabase projects don't give the public role table access by default.
+grant select, insert on public.players to anon;
+grant select, insert on public.picks to anon;
