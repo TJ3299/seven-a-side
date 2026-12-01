@@ -2,6 +2,8 @@
 // Questions: days/<YYYY-MM-DD>.json next to this file (Irish date).
 (() => {
 const { SUPABASE_URL, SUPABASE_KEY } = window.SEVEN_CONFIG || {};
+// Which game this page runs. The football game is the default; other games set window.SEVEN_GAME before loading this file.
+const GAME = Object.assign({ table: "picks", name: "Seven-a-Side", key: "s7" }, window.SEVEN_GAME || {});
 const TZ = "Europe/Dublin";
 const SHOT = 20; // seconds per question
 const $ = (id) => document.getElementById(id);
@@ -30,7 +32,7 @@ async function loadScores() {
   try {
     const [ps, picks] = await Promise.all([
       api("players?select=id,name"),
-      api("picks?select=player_id,day,q,answer,pts&limit=100000"),
+      api(GAME.table + "?select=player_id,day,q,answer,pts&limit=100000"),
     ]);
     players = Object.fromEntries(ps.map((p) => [p.id, p.name]));
     allPicks = picks;
@@ -82,7 +84,7 @@ function myPicks() {
   const out = [];
   allPicks.forEach((p) => { if (p.player_id === me && p.day === today) out[p.q] = { a: p.answer, p: p.pts, g: p.guess }; });
   // local copy holds the typed guess for display
-  try { const loc = JSON.parse(store.get("s7-picks-" + today) || "[]"); loc.forEach((x, i) => { if (x) out[i] = { ...(out[i] || {}), ...x }; }); } catch {}
+  try { const loc = JSON.parse(store.get(GAME.key + "-picks-" + today) || "[]"); loc.forEach((x, i) => { if (x) out[i] = { ...(out[i] || {}), ...x }; }); } catch {}
   return out;
 }
 function friendsShare(qi, ai) {
@@ -90,12 +92,12 @@ function friendsShare(qi, ai) {
   return rows.length ? Math.round((rows.filter((p) => p.answer === ai).length / rows.length) * 100) : 0;
 }
 async function savePick(qi, guess, ai, pts) {
-  const loc = (() => { try { return JSON.parse(store.get("s7-picks-" + today) || "[]"); } catch { return []; } })();
+  const loc = (() => { try { return JSON.parse(store.get(GAME.key + "-picks-" + today) || "[]"); } catch { return []; } })();
   loc[qi] = { g: guess.slice(0, 80), a: ai, p: pts };
-  store.set("s7-picks-" + today, JSON.stringify(loc));
+  store.set(GAME.key + "-picks-" + today, JSON.stringify(loc));
   allPicks.push({ player_id: me, day: today, q: qi, answer: ai, pts });
   try {
-    await api("picks", { method: "POST", headers: { Prefer: "return=minimal" },
+    await api(GAME.table, { method: "POST", headers: { Prefer: "return=minimal" },
       body: JSON.stringify({ player_id: me, day: today, q: qi, guess: guess.slice(0, 80), answer: ai, pts }) });
   } catch (e) {
     if (!String(e.message).includes("duplicate")) $("err").textContent = "Couldn't save that answer to the league. Check your connection.";
@@ -164,7 +166,7 @@ function renderPlay() {
         <button class="btn ghost" id="totable">See the table</button>
       </div><p class="help" id="copied" aria-live="polite"></p></div>`;
     $("share").onclick = async () => {
-      const txt = `Seven-a-Side · ${niceDate(today)}\n${day.theme}\n${line}  ${total} pts\n${location.origin + location.pathname}`;
+      const txt = `${GAME.name} · ${niceDate(today)}\n${day.theme}\n${line}  ${total} pts\n${location.origin + location.pathname}`;
       if (navigator.share) { try { await navigator.share({ text: txt }); return; } catch {} }
       try { await navigator.clipboard.writeText(txt); $("copied").textContent = "Copied. Paste it in the group chat."; }
       catch { $("copied").textContent = txt; }
@@ -222,7 +224,7 @@ function renderPlay() {
     renderPlay(); renderTable();
   };
   // Shot clock: start time remembered per question so a reload doesn't reset it.
-  const key = "s7-start-" + today + "-" + qi;
+  const key = GAME.key + "-start-" + today + "-" + qi;
   let started = +store.get(key) || Date.now();
   store.set(key, String(started));
   const tickClock = () => {

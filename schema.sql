@@ -30,3 +30,19 @@ create policy "record pick" on public.picks for insert to anon with check (day >
 -- Newer Supabase projects don't give the public role table access by default.
 grant select, insert on public.players to anon;
 grant select, insert on public.picks to anon;
+
+-- Square Ball (Irish sport game): same players, its own guesses table.
+create table if not exists public.irish_picks (
+  player_id uuid not null references public.players(id) on delete cascade,
+  day date not null,
+  q smallint not null check (q between 0 and 6),
+  guess text check (char_length(guess) <= 80),
+  answer smallint not null,
+  pts smallint not null check (pts between 0 and 100),
+  created_at timestamptz not null default now(),
+  primary key (player_id, day, q)
+);
+alter table public.irish_picks enable row level security;
+create policy "read irish picks" on public.irish_picks for select to anon using (true);
+create policy "record irish pick" on public.irish_picks for insert to anon with check (day >= current_date - 1);
+grant select, insert on public.irish_picks to anon;
