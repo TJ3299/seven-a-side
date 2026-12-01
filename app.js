@@ -180,7 +180,8 @@ function renderPlay() {
   if (!p) {
     body = `<div class="clock" id="clock"><div class="track"><div class="fill" id="fill"></div></div><span class="secs" id="secs">${SHOT}</span></div>
       <div class="row"><input id="guess" autocomplete="off" autocapitalize="words" placeholder="Your answer" aria-label="Your answer"><button class="btn" id="shoot">Shoot</button></div>
-      <p class="help">${q.answers.length} right answers on the list. One guess only. Whatever you've typed counts when the clock hits zero.</p>`;
+      <p class="help" id="tried" aria-live="polite"></p>
+      <p class="help">${q.answers.length} right answers on the list. Keep guessing until you hit one or the clock runs out. Your first right answer is the one that counts.</p>`;
   } else {
     const t = tier(p.p);
     const name = p.a >= 0 ? q.answers[p.a].name : null;
@@ -201,14 +202,23 @@ function renderPlay() {
     $("prev").onclick = () => { step--; renderPlay(); };
     return;
   }
-  const inp = $("guess"), qi = step;
+  const inp = $("guess"), qi = step, tried = [];
   const go = (timedOut) => {
     if (step !== qi || myPicks()[qi]) return;
     const g = inp.value.trim();
     if (!g && !timedOut) { inp.focus(); return; }
+    const ai = g ? match(q, g) : -1;
+    if (ai < 0 && !timedOut) {
+      // Wrong: keep the clock running and let them try again.
+      if (!tried.includes(g)) tried.push(g);
+      $("tried").textContent = "Not on the list: " + tried.join(", ");
+      inp.value = ""; inp.focus();
+      inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake");
+      return;
+    }
     clearInterval(clockTimer);
-    const ai = g ? match(q, g) : -1; const pts = ai >= 0 ? q.answers[ai].pts : 0;
-    savePick(qi, g || "", ai, pts).then(() => { if ($("view-table").hidden === false) renderTable(); });
+    const pts = ai >= 0 ? q.answers[ai].pts : 0;
+    savePick(qi, ai >= 0 ? g : (tried[tried.length - 1] || ""), ai, pts).then(() => { if ($("view-table").hidden === false) renderTable(); });
     renderPlay(); renderTable();
   };
   // Shot clock: start time remembered per question so a reload doesn't reset it.

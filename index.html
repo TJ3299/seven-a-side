@@ -77,6 +77,9 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--card); outl
 .clock.low .fill { background: var(--bad); }
 .clock .secs { font-family: var(--mono); font-weight: 700; font-size: 1.1rem; min-width: 2.5ch; text-align: right; font-variant-numeric: tabular-nums; }
 .clock.low .secs { color: var(--bad); }
+#tried { color: var(--bad); min-height: 0; }
+#tried:empty { display: none; }
+@media (prefers-reduced-motion: no-preference) { .shake { animation: shake .3s; } @keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } } }
 
 .verdict { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 14px; border-radius: 8px; background: var(--bg); }
 .verdict .ico { font-size: 1.8rem; }
@@ -126,7 +129,7 @@ tr.me td { font-weight: 700; }
   <section id="view-play"><div class="empty">Loading today's seven questions…</div></section>
   <section id="view-table" hidden></section>
   <div class="rules">
-    <p><b>How it works.</b> Seven questions a day, one guess each, 20 seconds per question. When the clock runs out, whatever you've typed is your shot. Every question has lots of right answers. The more obscure your answer, the more points it's worth.</p>
+    <p><b>How it works.</b> Seven questions a day, 20 seconds each. Guess as many times as you like before the clock runs out. Your first right answer counts. Every question has lots of right answers. The more obscure your answer, the more points it's worth.</p>
     <p>⚽ Goal is 50+ points. 🥅 On target is a correct but popular answer. ❌ Wide is a miss. New questions at midnight, Irish time.</p>
   </div>
 </main>
