@@ -1,0 +1,16 @@
+{"date":"2026-12-11","theme":"Doubling up","blurb":"Repeat winners, rematches and counties that do it in both codes.","questions":[
+{"tag":"GAA","prompt":"Name a county that has won both the All-Ireland senior football and senior hurling titles","answers":[
+{"name":"Cork","pts":10,"alt":["rebels"]},{"name":"Tipperary","pts":20,"alt":["tipp"]},{"name":"Dublin","pts":25,"alt":["dubs"]},{"name":"Galway","pts":30,"alt":["tribesmen"]},{"name":"Offaly","pts":40,"alt":[]},{"name":"Wexford","pts":55,"alt":[]},{"name":"Limerick","pts":75,"alt":[]},{"name":"Kerry","pts":85,"alt":["kingdom"]}]},
+{"tag":"GAA","prompt":"Name a county that has never won an All-Ireland senior men's football or hurling title","answers":[
+{"name":"Monaghan","pts":20,"alt":[]},{"name":"Westmeath","pts":30,"alt":[]},{"name":"Fermanagh","pts":35,"alt":[]},{"name":"Antrim","pts":40,"alt":[]},{"name":"Wicklow","pts":45,"alt":[]},{"name":"Carlow","pts":50,"alt":[]},{"name":"Longford","pts":55,"alt":[]},{"name":"Leitrim","pts":60,"alt":[]},{"name":"Sligo","pts":70,"alt":[]}]},
+{"tag":"Boxing","prompt":"Name a boxer who has fought Katie Taylor more than once as a professional (up to 2025)","answers":[
+{"name":"Amanda Serrano","pts":10,"alt":["serrano"]},{"name":"Chantelle Cameron","pts":40,"alt":["cameron"]},{"name":"Delfine Persoon","pts":85,"alt":["persoon"]}]},
+{"tag":"Racing","prompt":"Name a horse that won the Cheltenham Gold Cup more than once from 2000 to 2025","answers":[
+{"name":"Best Mate","pts":20,"alt":[]},{"name":"Kauto Star","pts":30,"alt":[]},{"name":"Galopin Des Champs","pts":35,"alt":["galopin"]},{"name":"Al Boum Photo","pts":70,"alt":[]}]},
+{"tag":"Rugby","prompt":"Name an Irish province that has won the Heineken Cup / Champions Cup","answers":[
+{"name":"Leinster","pts":10,"alt":[]},{"name":"Munster","pts":25,"alt":[]},{"name":"Ulster","pts":70,"alt":[]}]},
+{"tag":"Golf","prompt":"Name a golfer from the island of Ireland who won the Irish Open from 2000 to 2025","answers":[
+{"name":"Shane Lowry","pts":20,"alt":["lowry"]},{"name":"Rory McIlroy","pts":30,"alt":["rory","mcilroy"]},{"name":"Padraig Harrington","pts":60,"alt":["harrington","paddy harrington"]}]},
+{"tag":"Snooker","prompt":"Name a player beaten in a World Snooker Championship final by Alex Higgins, Dennis Taylor or Ken Doherty","answers":[
+{"name":"Steve Davis","pts":15,"alt":["davis"]},{"name":"Stephen Hendry","pts":35,"alt":["hendry"]},{"name":"Ray Reardon","pts":65,"alt":["reardon"]},{"name":"John Spencer","pts":90,"alt":["spencer"]}]}
+]}
