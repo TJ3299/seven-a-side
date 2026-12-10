@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-13",
+ "theme": "Wheels and leagues",
+ "blurb": "Kelly's classics, Roche's treble and the spring league winners.",
+ "questions": [
+  {
+   "tag": "Cycling",
+   "prompt": "Name a Monument classic that Sean Kelly won",
+   "answers": [
+    {
+     "name": "Paris-Roubaix",
+     "pts": 25,
+     "alt": [
+      "roubaix"
+     ]
+    },
+    {
+     "name": "Milan-San Remo",
+     "pts": 35,
+     "alt": [
+      "milan san remo",
+      "san remo"
+     ]
+    },
+    {
+     "name": "Liege-Bastogne-Liege",
+     "pts": 55,
+     "alt": [
+      "liege",
+      "liege bastogne liege"
+     ]
+    },
+    {
+     "name": "Giro di Lombardia",
+     "pts": 65,
+     "alt": [
+      "lombardia",
+      "tour of lombardy",
+      "il lombardia"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Cycling",
+   "prompt": "Name one of the three titles Stephen Roche won in 1987",
+   "answers": [
+    {
+     "name": "Tour de France",
+     "pts": 10,
+     "alt": [
+      "tour"
+     ]
+    },
+    {
+     "name": "Giro d'Italia",
+     "pts": 30,
+     "alt": [
+      "giro",
+      "tour of italy"
+     ]
+    },
+    {
+     "name": "World Road Race Championship",
+     "pts": 55,
+     "alt": [
+      "world championship",
+      "worlds",
+      "world championships",
+      "road race world championship"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name a county that has won Division 1 of the National Football League from 2015 to 2025",
+   "answers": [
+    {
+     "name": "Kerry",
+     "pts": 15,
+     "alt": [
+      "kingdom"
+     ]
+    },
+    {
+     "name": "Dublin",
+     "pts": 20,
+     "alt": [
+      "dubs"
+     ]
+    },
+    {
+     "name": "Mayo",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "Derry",
+     "pts": 65,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name a county that has won Division 1 of the National Hurling League from 2015 to 2025",
+   "answers": [
+    {
+     "name": "Limerick",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Kilkenny",
+     "pts": 30,
+     "alt": [
+      "cats"
+     ]
+    },
+    {
+     "name": "Waterford",
+     "pts": 45,
+     "alt": [
+      "deise"
+     ]
+    },
+    {
+     "name": "Clare",
+     "pts": 50,
+     "alt": [
+      "banner"
+     ]
+    },
+    {
+     "name": "Galway",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Cork",
+     "pts": 70,
+     "alt": [
+      "rebels"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a team Ireland beat on the way to the 2023 Grand Slam",
+   "answers": [
+    {
+     "name": "England",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "France",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Scotland",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Wales",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Italy",
+     "pts": 45,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Cricket",
+   "prompt": "Name a team Ireland beat at the 2011 Cricket World Cup",
+   "answers": [
+    {
+     "name": "England",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Netherlands",
+     "pts": 70,
+     "alt": [
+      "holland"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a League of Ireland club that reached the group or league phase of a UEFA club competition (up to 2024)",
+   "answers": [
+    {
+     "name": "Shamrock Rovers",
+     "pts": 20,
+     "alt": [
+      "rovers",
+      "hoops"
+     ]
+    },
+    {
+     "name": "Dundalk",
+     "pts": 30,
+     "alt": [
+      "lilywhites"
+     ]
+    }
+   ]
+  }
+ ]
+}

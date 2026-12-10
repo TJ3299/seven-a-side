@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-12",
+ "theme": "Winners' enclosure",
+ "blurb": "Gold Cups, Grand Nationals and finals won and lost.",
+ "questions": [
+  {
+   "tag": "Racing",
+   "prompt": "Name an Irish-trained horse that won the Cheltenham Gold Cup from 2017 to 2025",
+   "answers": [
+    {
+     "name": "Galopin Des Champs",
+     "pts": 15,
+     "alt": [
+      "galopin"
+     ]
+    },
+    {
+     "name": "Al Boum Photo",
+     "pts": 25,
+     "alt": []
+    },
+    {
+     "name": "A Plus Tard",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Minella Indo",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Sizing John",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Inothewayurthinkin",
+     "pts": 80,
+     "alt": [
+      "inothewayurthinkin"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name an Irish trainer who has won the Champion Hurdle from 2015 to 2025",
+   "answers": [
+    {
+     "name": "Willie Mullins",
+     "pts": 15,
+     "alt": [
+      "mullins"
+     ]
+    },
+    {
+     "name": "Henry de Bromhead",
+     "pts": 35,
+     "alt": [
+      "de bromhead"
+     ]
+    },
+    {
+     "name": "Gavin Cromwell",
+     "pts": 80,
+     "alt": [
+      "cromwell"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name a horse that won the Aintree Grand National more than once since 1970",
+   "answers": [
+    {
+     "name": "Red Rum",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Tiger Roll",
+     "pts": 30,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name a weight division in which Katie Taylor has held a professional world title (up to 2025)",
+   "answers": [
+    {
+     "name": "Lightweight",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Light Welterweight",
+     "pts": 60,
+     "alt": [
+      "super lightweight",
+      "junior welterweight",
+      "light welter"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Cricket",
+   "prompt": "Name a team Ireland beat at the 2007 Cricket World Cup",
+   "answers": [
+    {
+     "name": "Pakistan",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Bangladesh",
+     "pts": 70,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name a county Kilkenny beat in an All-Ireland senior hurling final from 2000 to 2015",
+   "answers": [
+    {
+     "name": "Tipperary",
+     "pts": 15,
+     "alt": [
+      "tipp"
+     ]
+    },
+    {
+     "name": "Galway",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Cork",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Waterford",
+     "pts": 50,
+     "alt": [
+      "deise"
+     ]
+    },
+    {
+     "name": "Limerick",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Offaly",
+     "pts": 70,
+     "alt": []
+    },
+    {
+     "name": "Clare",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a team that beat Leinster in a Champions Cup final (2018 to 2025)",
+   "answers": [
+    {
+     "name": "La Rochelle",
+     "pts": 15,
+     "alt": [
+      "rochelle"
+     ]
+    },
+    {
+     "name": "Toulouse",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Saracens",
+     "pts": 45,
+     "alt": [
+      "sarries"
+     ]
+    }
+   ]
+  }
+ ]
+}
