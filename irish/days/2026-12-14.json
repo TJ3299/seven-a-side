@@ -1,0 +1,35 @@
+{"date":"2026-12-14","theme":"Days we'll never forget","blurb":"Famous Irish sporting days and the names who wrote themselves into them.","questions":[
+{"tag":"Soccer","prompt":"Name a Republic of Ireland goalscorer at Italia 90","answers":[
+ {"name":"Kevin Sheedy","pts":30,"alt":["sheedy"]},
+ {"name":"Niall Quinn","pts":40,"alt":["quinn"]}]},
+{"tag":"Soccer","prompt":"Name a Republic of Ireland goalscorer at the 2002 World Cup","answers":[
+ {"name":"Robbie Keane","pts":10,"alt":["keane","robbie"]},
+ {"name":"Matt Holland","pts":40,"alt":["holland"]},
+ {"name":"Damien Duff","pts":55,"alt":["duff","duffer"]},
+ {"name":"Gary Breen","pts":75,"alt":["breen"]}]},
+{"tag":"Rugby","prompt":"Name an Ireland try scorer in the first win over the All Blacks (Chicago, 2016)","answers":[
+ {"name":"CJ Stander","pts":40,"alt":["stander","c j stander"]},
+ {"name":"Conor Murray","pts":35,"alt":["murray"]},
+ {"name":"Robbie Henshaw","pts":40,"alt":["henshaw"]},
+ {"name":"Simon Zebo","pts":55,"alt":["zebo"]},
+ {"name":"Jordi Murphy","pts":80,"alt":["jordi"]}]},
+{"tag":"Rugby","prompt":"Name an Ireland try scorer in the 2009 Grand Slam decider against Wales","answers":[
+ {"name":"Brian O'Driscoll","pts":20,"alt":["bod","odriscoll","o driscoll","drico"]},
+ {"name":"Tommy Bowe","pts":40,"alt":["bowe"]}]},
+{"tag":"GAA","prompt":"Name a county Dublin beat in an All-Ireland senior football final during the six-in-a-row (2015 to 2020)","answers":[
+ {"name":"Mayo","pts":10,"alt":[]},
+ {"name":"Kerry","pts":25,"alt":[]},
+ {"name":"Tyrone","pts":45,"alt":[]}]},
+{"tag":"Golf","prompt":"Name a course where a golfer from the island of Ireland won The Open (2007 to 2025)","answers":[
+ {"name":"Royal Portrush","pts":10,"alt":["portrush"]},
+ {"name":"Carnoustie","pts":40,"alt":[]},
+ {"name":"Royal Birkdale","pts":50,"alt":["birkdale"]},
+ {"name":"Royal Liverpool","pts":60,"alt":["hoylake"]},
+ {"name":"Royal St George's","pts":60,"alt":["royal st georges","st georges","sandwich"]}]},
+{"tag":"Racing","prompt":"Name a horse that won the Champion Hurdle more than once (2000 to 2025)","answers":[
+ {"name":"Istabraq","pts":20,"alt":[]},
+ {"name":"Honeysuckle","pts":15,"alt":[]},
+ {"name":"Hurricane Fly","pts":35,"alt":[]},
+ {"name":"Buveur d'Air","pts":55,"alt":["buveur dair","buveur d air"]},
+ {"name":"Hardy Eustace","pts":60,"alt":[]}]}
+]}
