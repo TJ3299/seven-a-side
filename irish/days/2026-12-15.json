@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-15",
+ "theme": "Trophy cabinet",
+ "blurb": "Who lifted what, and who they beat to get it.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a county Limerick beat in an All-Ireland senior hurling final from 2018 to 2023",
+   "answers": [
+    {
+     "name": "Kilkenny",
+     "pts": 15,
+     "alt": [
+      "cats"
+     ]
+    },
+    {
+     "name": "Galway",
+     "pts": 35,
+     "alt": [
+      "tribesmen"
+     ]
+    },
+    {
+     "name": "Cork",
+     "pts": 40,
+     "alt": [
+      "rebels"
+     ]
+    },
+    {
+     "name": "Waterford",
+     "pts": 50,
+     "alt": [
+      "deise"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name a county that won the Joe McDonagh Cup from 2018 to 2024",
+   "answers": [
+    {
+     "name": "Antrim",
+     "pts": 25,
+     "alt": [
+      "saffrons"
+     ]
+    },
+    {
+     "name": "Carlow",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "Offaly",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "Laois",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Westmeath",
+     "pts": 75,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a year Leinster won the Heineken Cup or Champions Cup (up to 2025)",
+   "answers": [
+    {
+     "name": "2018",
+     "pts": 20,
+     "alt": [
+      "18"
+     ]
+    },
+    {
+     "name": "2009",
+     "pts": 30,
+     "alt": [
+      "09"
+     ]
+    },
+    {
+     "name": "2011",
+     "pts": 45,
+     "alt": [
+      "11"
+     ]
+    },
+    {
+     "name": "2012",
+     "pts": 45,
+     "alt": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name an Ireland try scorer in the 2018 Grand Slam win at Twickenham",
+   "answers": [
+    {
+     "name": "Jacob Stockdale",
+     "pts": 25,
+     "alt": [
+      "stockdale"
+     ]
+    },
+    {
+     "name": "CJ Stander",
+     "pts": 50,
+     "alt": [
+      "stander",
+      "c j stander"
+     ]
+    },
+    {
+     "name": "Garry Ringrose",
+     "pts": 55,
+     "alt": [
+      "ringrose",
+      "gary ringrose"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name a Cheltenham Gold Cup winner from 2010 to 2016",
+   "answers": [
+    {
+     "name": "Don Cossack",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Coneygree",
+     "pts": 55,
+     "alt": []
+    },
+    {
+     "name": "Long Run",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Lord Windermere",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Bobs Worth",
+     "pts": 65,
+     "alt": [
+      "bob's worth"
+     ]
+    },
+    {
+     "name": "Imperial Commander",
+     "pts": 70,
+     "alt": []
+    },
+    {
+     "name": "Synchronised",
+     "pts": 80,
+     "alt": [
+      "synchronized"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Cricket",
+   "prompt": "Name a team Ireland beat at the 2015 Cricket World Cup",
+   "answers": [
+    {
+     "name": "West Indies",
+     "pts": 30,
+     "alt": [
+      "windies"
+     ]
+    },
+    {
+     "name": "Zimbabwe",
+     "pts": 55,
+     "alt": []
+    },
+    {
+     "name": "United Arab Emirates",
+     "pts": 70,
+     "alt": [
+      "uae"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Olympics",
+   "prompt": "Name a member of Ireland's mixed 4x400m relay team that won the final at the 2024 European Athletics Championships in Rome",
+   "answers": [
+    {
+     "name": "Rhasidat Adeleke",
+     "pts": 20,
+     "alt": [
+      "adeleke"
+     ]
+    },
+    {
+     "name": "Thomas Barr",
+     "pts": 40,
+     "alt": [
+      "barr"
+     ]
+    },
+    {
+     "name": "Sharlene Mawdsley",
+     "pts": 55,
+     "alt": [
+      "mawdsley"
+     ]
+    },
+    {
+     "name": "Chris O'Donnell",
+     "pts": 70,
+     "alt": [
+      "chris o donnell",
+      "odonnell"
+     ]
+    }
+   ]
+  }
+ ]
+}
