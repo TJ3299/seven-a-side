@@ -1,0 +1,49 @@
+{"date":"2026-12-17","theme":"Club colours","blurb":"Clubs, counties and the jerseys behind the stars.","questions":[
+{"tag":"GAA","prompt":"Name a club that won the All-Ireland senior club football championship from 2015 to 2025","answers":[
+{"name":"Corofin","pts":15,"alt":[]},
+{"name":"Kilmacud Crokes","pts":30,"alt":["kilmacud"]},
+{"name":"Dr Crokes","pts":40,"alt":["doctor crokes","crokes"]},
+{"name":"Ballyboden St Enda's","pts":60,"alt":["ballyboden","ballyboden st endas"]},
+{"name":"Kilcoo","pts":45,"alt":[]},
+{"name":"St Brigid's","pts":75,"alt":["st brigids","saint brigids"]},
+{"name":"Cuala","pts":60,"alt":[]}]},
+{"tag":"GAA","prompt":"Name a club that won the All-Ireland senior club hurling championship from 2015 to 2024","answers":[
+{"name":"Ballyhale Shamrocks","pts":15,"alt":["ballyhale"]},
+{"name":"Cuala","pts":35,"alt":[]},
+{"name":"Ballygunner","pts":40,"alt":[]},
+{"name":"Na Piarsaigh","pts":60,"alt":[]},
+{"name":"St Thomas'","pts":70,"alt":["st thomas","saint thomas"]}]},
+{"tag":"Rugby","prompt":"Name a team Munster faced in a Heineken Cup final","answers":[
+{"name":"Toulouse","pts":20,"alt":["stade toulousain"]},
+{"name":"Biarritz","pts":30,"alt":["biarritz olympique"]},
+{"name":"Leicester Tigers","pts":55,"alt":["leicester"]},
+{"name":"Northampton Saints","pts":70,"alt":["northampton"]}]},
+{"tag":"Rugby","prompt":"Name a club Johnny Sexton played for (club or province)","answers":[
+{"name":"Leinster","pts":10,"alt":[]},
+{"name":"Racing 92","pts":30,"alt":["racing","racing metro","racing metro 92"]},
+{"name":"St Mary's College","pts":85,"alt":["st marys","st marys college","saint marys"]}]},
+{"tag":"Soccer","prompt":"Name a senior club Roy Keane played for","answers":[
+{"name":"Manchester United","pts":10,"alt":["man united","man utd","united"]},
+{"name":"Nottingham Forest","pts":30,"alt":["forest","nottm forest"]},
+{"name":"Celtic","pts":45,"alt":[]},
+{"name":"Cobh Ramblers","pts":80,"alt":["cobh"]}]},
+{"tag":"Soccer","prompt":"Name a senior club Robbie Keane played for (including loans)","answers":[
+{"name":"Tottenham Hotspur","pts":10,"alt":["tottenham","spurs"]},
+{"name":"LA Galaxy","pts":20,"alt":["galaxy","los angeles galaxy"]},
+{"name":"Liverpool","pts":25,"alt":[]},
+{"name":"Leeds United","pts":40,"alt":["leeds"]},
+{"name":"Inter Milan","pts":50,"alt":["inter","internazionale"]},
+{"name":"Wolverhampton Wanderers","pts":55,"alt":["wolves","wolverhampton"]},
+{"name":"Coventry City","pts":65,"alt":["coventry"]},
+{"name":"Celtic","pts":55,"alt":[]},
+{"name":"West Ham United","pts":70,"alt":["west ham"]},
+{"name":"Aston Villa","pts":75,"alt":["villa"]},
+{"name":"ATK","pts":95,"alt":["atletico de kolkata","atk kolkata"]}]},
+{"tag":"Golf","prompt":"Name a golfer from the island of Ireland who played for Europe in a Ryder Cup from 2002 to 2025","answers":[
+{"name":"Rory McIlroy","pts":10,"alt":["rory","mcilroy"]},
+{"name":"Shane Lowry","pts":20,"alt":["lowry"]},
+{"name":"Padraig Harrington","pts":25,"alt":["harrington","paddy harrington"]},
+{"name":"Graeme McDowell","pts":40,"alt":["gmac","g mac","mcdowell"]},
+{"name":"Darren Clarke","pts":45,"alt":["clarke"]},
+{"name":"Paul McGinley","pts":60,"alt":["mcginley"]}]}
+]}
