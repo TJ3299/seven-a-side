@@ -1,0 +1,47 @@
+{"date":"2026-12-18","theme":"Northern lights","blurb":"Ulster heroes and Northern stars, from Croke Park to the World Cup.","questions":[
+{"tag":"GAA","prompt":"Name an Ulster county that has played in an All-Ireland senior football final since 2000","answers":[
+{"name":"Tyrone","pts":15,"alt":["tir eoghain"]},
+{"name":"Armagh","pts":20,"alt":["ard mhacha"]},
+{"name":"Donegal","pts":25,"alt":["dun na ngall"]},
+{"name":"Down","pts":80,"alt":["an dun"]}]},
+{"tag":"GAA","prompt":"Name a manager who led an Ulster county to Sam Maguire since 1990","answers":[
+{"name":"Mickey Harte","pts":10,"alt":["harte"]},
+{"name":"Jim McGuinness","pts":20,"alt":["mcguinness"]},
+{"name":"Joe Kernan","pts":30,"alt":["kernan"]},
+{"name":"Kieran McGeeney","pts":30,"alt":["mcgeeney","geezer"]},
+{"name":"Brian Dooher","pts":45,"alt":["dooher"]},
+{"name":"Feargal Logan","pts":50,"alt":["logan","fergal logan"]},
+{"name":"Pete McGrath","pts":65,"alt":["peter mcgrath"]},
+{"name":"Brian McEniff","pts":70,"alt":["mceniff"]},
+{"name":"Eamonn Coleman","pts":85,"alt":["eamon coleman","coleman"]}]},
+{"tag":"Soccer","prompt":"Name a country Northern Ireland played at the 1982 World Cup","answers":[
+{"name":"Spain","pts":15,"alt":[]},
+{"name":"France","pts":35,"alt":[]},
+{"name":"Austria","pts":60,"alt":[]},
+{"name":"Yugoslavia","pts":65,"alt":[]},
+{"name":"Honduras","pts":70,"alt":[]}]},
+{"tag":"Soccer","prompt":"Name a country Northern Ireland played at Euro 2016","answers":[
+{"name":"Wales","pts":15,"alt":[]},
+{"name":"Germany","pts":30,"alt":[]},
+{"name":"Ukraine","pts":45,"alt":[]},
+{"name":"Poland","pts":50,"alt":[]}]},
+{"tag":"Racing","prompt":"Name a horse AP McCoy rode to win the Grand National, Champion Hurdle or Cheltenham Gold Cup","answers":[
+{"name":"Don't Push It","pts":15,"alt":["dont push it"]},
+{"name":"Synchronised","pts":35,"alt":["synchronized"]},
+{"name":"Binocular","pts":55,"alt":[]},
+{"name":"Brave Inca","pts":60,"alt":[]},
+{"name":"Mr Mulligan","pts":80,"alt":["mister mulligan"]},
+{"name":"Make A Stand","pts":85,"alt":["make a stand"]}]},
+{"tag":"Rugby","prompt":"Name a team Ulster faced in a Heineken Cup final","answers":[
+{"name":"Leinster","pts":20,"alt":[]},
+{"name":"Colomiers","pts":60,"alt":["us colomiers"]}]},
+{"tag":"Boxing","prompt":"Name a boxer from Northern Ireland who won an Olympic medal for Ireland","answers":[
+{"name":"Paddy Barnes","pts":15,"alt":["barnes"]},
+{"name":"Michael Conlan","pts":20,"alt":["conlan","mick conlan"]},
+{"name":"Wayne McCullough","pts":35,"alt":["mccullough","pocket rocket"]},
+{"name":"Aidan Walsh","pts":45,"alt":["walsh"]},
+{"name":"Hugh Russell","pts":75,"alt":["russell"]},
+{"name":"Jim McCourt","pts":90,"alt":["mccourt","jimmy mccourt"]},
+{"name":"John Caldwell","pts":90,"alt":["caldwell"]},
+{"name":"Freddie Gilroy","pts":90,"alt":["gilroy","freddy gilroy"]}]}
+]}
