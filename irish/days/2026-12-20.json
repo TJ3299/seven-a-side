@@ -1,0 +1,25 @@
+{"date": "2026-12-20", "theme": "All in the family", "blurb": "Brothers, sisters and dynasties who kept Irish sport in the family.","questions":[
+{"tag":"Olympics","prompt":"Name an O'Donovan brother who won an Olympic rowing medal","answers":[
+{"name": "Paul O'Donovan", "pts": 15, "alt": ["paul odonovan"]},
+{"name": "Gary O'Donovan", "pts": 25, "alt": ["gary odonovan"]}]},
+{"tag":"Racing","prompt":"Name a member of the Mullins family who trained or rode an Aintree Grand National winner (up to 2025)","answers":[
+{"name": "Willie Mullins", "pts": 15, "alt": ["wp mullins"]},
+{"name": "Patrick Mullins", "pts": 40, "alt": ["paddy mullins jr"]},
+{"name": "Emmet Mullins", "pts": 55, "alt": ["emmett mullins"]},
+{"name": "David Mullins", "pts": 75, "alt": ["davy mullins"]}]},
+{"tag":"GAA","prompt":"Name a Spillane brother who won a senior All-Ireland football medal with Kerry","answers":[
+{"name": "Pat Spillane", "pts": 10, "alt": ["pat"]},
+{"name": "Mick Spillane", "pts": 60, "alt": ["mick", "michael spillane"]},
+{"name": "Tom Spillane", "pts": 65, "alt": ["tom", "tommy spillane"]}]},
+{"tag":"Rugby","prompt":"Name a Kearney brother capped by Ireland","answers":[
+{"name": "Rob Kearney", "pts": 15, "alt": ["rob", "robert kearney"]},
+{"name": "Dave Kearney", "pts": 50, "alt": ["dave", "david kearney"]}]},
+{"tag":"Cricket","prompt":"Name an O'Brien brother who played for Ireland at the 2011 Cricket World Cup","answers":[
+{"name": "Kevin O'Brien", "pts": 20, "alt": ["kevin obrien"]},
+{"name": "Niall O'Brien", "pts": 40, "alt": ["niall obrien"]}]},
+{"tag":"Boxing","prompt":"Name a Conlan brother who has boxed professionally","answers":[
+{"name": "Michael Conlan", "pts": 15, "alt": ["mick conlan", "michael"]},
+{"name": "Jamie Conlan", "pts": 55, "alt": ["jamie"]}]},
+{"tag":"Boxing","prompt":"Name a Walsh sibling who boxed for Ireland at the Tokyo 2020 Olympics","answers":[
+{"name": "Aidan Walsh", "pts": 25, "alt": ["aidan"]},
+{"name": "Michaela Walsh", "pts": 45, "alt": ["michaela"]}]}]}

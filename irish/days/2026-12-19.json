@@ -1,0 +1,44 @@
+{"date": "2026-12-19", "theme": "Men in charge", "blurb": "The managers, coaches and captains of the dugout who brought home the silverware.","questions":[
+{"tag":"GAA","prompt":"Name a manager who led a county to the All-Ireland senior hurling title from 2010 to 2025","answers":[
+{"name": "Brian Cody", "pts": 10, "alt": ["cody"]},
+{"name": "John Kiely", "pts": 15, "alt": ["kiely"]},
+{"name": "Liam Sheedy", "pts": 35, "alt": ["sheedy"]},
+{"name": "Davy Fitzgerald", "pts": 30, "alt": ["davy fitz", "fitzgerald"]},
+{"name": "Brian Lohan", "pts": 40, "alt": ["lohan"]},
+{"name": "Liam Cahill", "pts": 45, "alt": ["cahill"]},
+{"name": "Micheal Donoghue", "pts": 60, "alt": ["donoghue", "michael donoghue"]},
+{"name": "Michael Ryan", "pts": 85, "alt": ["ryan"]}]},
+{"tag":"Rugby","prompt":"Name a head coach who led Ireland to a Grand Slam since 2000","answers":[
+{"name": "Andy Farrell", "pts": 10, "alt": ["farrell", "faz"]},
+{"name": "Joe Schmidt", "pts": 20, "alt": ["schmidt"]},
+{"name": "Declan Kidney", "pts": 40, "alt": ["kidney", "deccie"]}]},
+{"tag":"Rugby","prompt":"Name a head coach who won the Heineken Cup / Champions Cup with an Irish province","answers":[
+{"name": "Joe Schmidt", "pts": 20, "alt": ["schmidt"]},
+{"name": "Declan Kidney", "pts": 25, "alt": ["kidney"]},
+{"name": "Leo Cullen", "pts": 25, "alt": ["cullen"]},
+{"name": "Michael Cheika", "pts": 55, "alt": ["cheika"]},
+{"name": "Harry Williams", "pts": 95, "alt": ["williams"]}]},
+{"tag":"Soccer","prompt":"Name a Republic of Ireland men's manager who led the team to a World Cup or European Championship","answers":[
+{"name": "Jack Charlton", "pts": 10, "alt": ["big jack", "charlton"]},
+{"name": "Mick McCarthy", "pts": 20, "alt": ["mccarthy"]},
+{"name": "Martin O'Neill", "pts": 30, "alt": ["martin oneill", "oneill"]},
+{"name": "Giovanni Trapattoni", "pts": 30, "alt": ["trap", "trapattoni"]}]},
+{"tag":"Soccer","prompt":"Name a manager who won the League of Ireland Premier Division with Shamrock Rovers or Dundalk from 2010 to 2025","answers":[
+{"name": "Stephen Bradley", "pts": 15, "alt": ["bradley"]},
+{"name": "Stephen Kenny", "pts": 15, "alt": ["kenny"]},
+{"name": "Michael O'Neill", "pts": 60, "alt": ["michael oneill"]},
+{"name": "Vinny Perth", "pts": 70, "alt": ["perth", "vinnie perth"]}]},
+{"tag":"Racing","prompt":"Name a trainer of an Irish-trained Aintree Grand National winner from 2016 to 2025","answers":[
+{"name": "Willie Mullins", "pts": 15, "alt": ["w p mullins", "wp mullins"]},
+{"name": "Gordon Elliott", "pts": 15, "alt": ["elliott", "elliot"]},
+{"name": "Henry de Bromhead", "pts": 35, "alt": ["de bromhead", "bromhead"]},
+{"name": "Emmet Mullins", "pts": 65, "alt": ["emmett mullins"]},
+{"name": "Mouse Morris", "pts": 80, "alt": ["morris", "michael morris"]}]},
+{"tag":"Golf","prompt":"Name a European Ryder Cup captain from 2010 to 2025","answers":[
+{"name": "Luke Donald", "pts": 15, "alt": ["donald"]},
+{"name": "Padraig Harrington", "pts": 20, "alt": ["harrington", "paddy harrington"]},
+{"name": "Paul McGinley", "pts": 25, "alt": ["mcginley"]},
+{"name": "Darren Clarke", "pts": 25, "alt": ["clarke"]},
+{"name": "Thomas Bjorn", "pts": 50, "alt": ["bjorn"]},
+{"name": "Jose Maria Olazabal", "pts": 55, "alt": ["olazabal", "ollie"]},
+{"name": "Colin Montgomerie", "pts": 50, "alt": ["monty", "montgomerie"]}]}]}
