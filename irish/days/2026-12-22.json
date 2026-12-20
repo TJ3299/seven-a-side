@@ -1,0 +1,33 @@
+{"date":"2026-12-22","theme":"Firsts","blurb":"Breakthroughs, debuts and maiden wins that changed Irish sport.","questions":[
+{"tag":"GAA","prompt":"Name a county that won its first ever All-Ireland senior football title since 1990","answers":[
+{"name":"Tyrone","pts":15,"alt":["tir eoghain"]},
+{"name":"Armagh","pts":20,"alt":["ard mhacha"]},
+{"name":"Donegal","pts":35,"alt":["dun na ngall"]},
+{"name":"Derry","pts":55,"alt":["londonderry","doire"]}]},
+{"tag":"GAA","prompt":"Name a county beaten in the final when Donegal (1992), Derry (1993), Armagh (2002) or Tyrone (2003) won a first Sam Maguire","answers":[
+{"name":"Kerry","pts":25,"alt":["ciarrai"]},
+{"name":"Armagh","pts":35,"alt":[]},
+{"name":"Dublin","pts":45,"alt":["dubs","the dubs"]},
+{"name":"Cork","pts":65,"alt":["corcaigh"]}]},
+{"tag":"Rugby","prompt":"Name a team Ireland beat at the first Rugby World Cup in 1987","answers":[
+{"name":"Canada","pts":50,"alt":[]},
+{"name":"Tonga","pts":60,"alt":[]}]},
+{"tag":"Golf","prompt":"Name a regular (non-senior) major that Padraig Harrington won","answers":[
+{"name":"The Open","pts":15,"alt":["open championship","british open","open"]},
+{"name":"PGA Championship","pts":55,"alt":["us pga","pga","uspga"]}]},
+{"tag":"Racing","prompt":"Name a horse that has won the Cheltenham Gold Cup for Willie Mullins (up to 2025)","answers":[
+{"name":"Galopin Des Champs","pts":20,"alt":["galopin"]},
+{"name":"Al Boum Photo","pts":45,"alt":["al boum"]}]},
+{"tag":"Olympics","prompt":"Name a sport in which Ireland has won an Olympic medal (up to Paris 2024, excluding art competitions)","answers":[
+{"name":"Boxing","pts":10,"alt":[]},
+{"name":"Athletics","pts":20,"alt":["track and field","running"]},
+{"name":"Rowing","pts":20,"alt":[]},
+{"name":"Swimming","pts":30,"alt":[]},
+{"name":"Gymnastics","pts":45,"alt":["pommel horse"]},
+{"name":"Sailing","pts":60,"alt":["yachting"]},
+{"name":"Equestrian","pts":85,"alt":["show jumping","showjumping","equestrianism"]}]},
+{"tag":"Cricket","prompt":"Name a team Ireland played in their first three men's Test matches (2018 to 2019)","answers":[
+{"name":"England","pts":25,"alt":[]},
+{"name":"Pakistan","pts":40,"alt":[]},
+{"name":"Afghanistan","pts":60,"alt":[]}]}
+]}
