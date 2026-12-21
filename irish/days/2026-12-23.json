@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-23",
+ "theme": "Home and away",
+ "blurb": "Famous grounds, courses and finish lines, from Thurles to Augusta.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a county ground (GAA) in Munster, one of the main grounds used by the Munster county teams",
+   "answers": [
+    {
+     "name": "Páirc Uí Chaoimh",
+     "pts": 15,
+     "alt": [
+      "pairc ui chaoimh",
+      "supervalu pairc ui chaoimh",
+      "the pairc"
+     ]
+    },
+    {
+     "name": "Semple Stadium",
+     "pts": 10,
+     "alt": [
+      "semple",
+      "thurles",
+      "fbd semple stadium"
+     ]
+    },
+    {
+     "name": "Fitzgerald Stadium",
+     "pts": 25,
+     "alt": [
+      "fitzgerald",
+      "killarney"
+     ]
+    },
+    {
+     "name": "Gaelic Grounds",
+     "pts": 20,
+     "alt": [
+      "limerick gaelic grounds",
+      "the gaelic grounds",
+      "tus gaelic grounds"
+     ]
+    },
+    {
+     "name": "Cusack Park",
+     "pts": 35,
+     "alt": [
+      "cusack park ennis",
+      "ennis",
+      "zimmer biomet pairc chiosog",
+      "pairc chiosog"
+     ]
+    },
+    {
+     "name": "Walsh Park",
+     "pts": 45,
+     "alt": [
+      "walsh park waterford",
+      "azzurri walsh park"
+     ]
+    },
+    {
+     "name": "Austin Stack Park",
+     "pts": 70,
+     "alt": [
+      "austin stack",
+      "tralee"
+     ]
+    },
+    {
+     "name": "Páirc Uí Rinn",
+     "pts": 75,
+     "alt": [
+      "pairc ui rinn"
+     ]
+    },
+    {
+     "name": "Fraher Field",
+     "pts": 95,
+     "alt": [
+      "fraher",
+      "dungarvan"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name an overseas team that plays in the Connacht senior football championship",
+   "answers": [
+    {
+     "name": "New York",
+     "pts": 15,
+     "alt": [
+      "ny",
+      "new york gaa"
+     ]
+    },
+    {
+     "name": "London",
+     "pts": 20,
+     "alt": [
+      "london gaa"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a stadium where Leinster have won a Heineken Cup / Champions Cup final (up to 2025)",
+   "answers": [
+    {
+     "name": "Millennium Stadium",
+     "pts": 20,
+     "alt": [
+      "principality stadium",
+      "cardiff",
+      "the millennium"
+     ]
+    },
+    {
+     "name": "Twickenham",
+     "pts": 30,
+     "alt": [
+      "twickenham stadium",
+      "allianz stadium",
+      "london"
+     ]
+    },
+    {
+     "name": "Murrayfield",
+     "pts": 35,
+     "alt": [
+      "murrayfield stadium",
+      "edinburgh"
+     ]
+    },
+    {
+     "name": "San Mamés",
+     "pts": 55,
+     "alt": [
+      "san mames",
+      "bilbao",
+      "san mames bilbao"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name a racecourse that hosts one of these: Irish Derby, Irish Grand National, Irish Gold Cup, Punchestown Gold Cup or Galway Plate",
+   "answers": [
+    {
+     "name": "Punchestown",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Galway",
+     "pts": 10,
+     "alt": [
+      "ballybrit",
+      "galway races"
+     ]
+    },
+    {
+     "name": "The Curragh",
+     "pts": 20,
+     "alt": [
+      "curragh"
+     ]
+    },
+    {
+     "name": "Leopardstown",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Fairyhouse",
+     "pts": 35,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name the home ground of Bohemians, Shelbourne, Shamrock Rovers, St Patrick's Athletic or UCD (2025 season)",
+   "answers": [
+    {
+     "name": "Dalymount Park",
+     "pts": 15,
+     "alt": [
+      "dalymount",
+      "dalyer"
+     ]
+    },
+    {
+     "name": "Tallaght Stadium",
+     "pts": 15,
+     "alt": [
+      "tallaght"
+     ]
+    },
+    {
+     "name": "Tolka Park",
+     "pts": 25,
+     "alt": [
+      "tolka"
+     ]
+    },
+    {
+     "name": "Richmond Park",
+     "pts": 40,
+     "alt": [
+      "richmond",
+      "inchicore"
+     ]
+    },
+    {
+     "name": "UCD Bowl",
+     "pts": 75,
+     "alt": [
+      "the ucd bowl",
+      "belfield bowl",
+      "belfield"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Golf",
+   "prompt": "Name a course where Rory McIlroy has won a major (up to 2025)",
+   "answers": [
+    {
+     "name": "Augusta National",
+     "pts": 10,
+     "alt": [
+      "augusta"
+     ]
+    },
+    {
+     "name": "Royal Liverpool",
+     "pts": 35,
+     "alt": [
+      "hoylake",
+      "royal liverpool hoylake"
+     ]
+    },
+    {
+     "name": "Congressional",
+     "pts": 50,
+     "alt": [
+      "congressional country club"
+     ]
+    },
+    {
+     "name": "Valhalla",
+     "pts": 45,
+     "alt": [
+      "valhalla golf club"
+     ]
+    },
+    {
+     "name": "Kiawah Island",
+     "pts": 55,
+     "alt": [
+      "kiawah",
+      "the ocean course",
+      "ocean course"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Cycling",
+   "prompt": "Name an Irish town or city where a stage of the 1998 Tour de France started or finished",
+   "answers": [
+    {
+     "name": "Dublin",
+     "pts": 10,
+     "alt": [
+      "dublin city"
+     ]
+    },
+    {
+     "name": "Cork",
+     "pts": 40,
+     "alt": [
+      "cork city"
+     ]
+    },
+    {
+     "name": "Enniscorthy",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  }
+ ]
+}
