@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-24",
+ "theme": "Selection box",
+ "blurb": "A Christmas Eve assortment: Santa's colours, a Kempton cracker and a boxer beaten by a Santa.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a county whose traditional GAA colours are red and white",
+   "answers": [
+    {
+     "name": "Cork",
+     "pts": 10,
+     "alt": [
+      "the rebels"
+     ]
+    },
+    {
+     "name": "Tyrone",
+     "pts": 20,
+     "alt": [
+      "red hand"
+     ]
+    },
+    {
+     "name": "Derry",
+     "pts": 35,
+     "alt": [
+      "oak leaf"
+     ]
+    },
+    {
+     "name": "Louth",
+     "pts": 45,
+     "alt": [
+      "the wee county"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name an Irish-trained horse that won the King George VI Chase, Kempton's Christmas highlight, from 2000 to 2024",
+   "answers": [
+    {
+     "name": "Kicking King",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Hewick",
+     "pts": 25,
+     "alt": []
+    },
+    {
+     "name": "Banbridge",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Florida Pearl",
+     "pts": 55,
+     "alt": []
+    },
+    {
+     "name": "Tornado Flyer",
+     "pts": 70,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name a boxer who beat Carl Frampton in his professional career",
+   "answers": [
+    {
+     "name": "Leo Santa Cruz",
+     "pts": 20,
+     "alt": [
+      "santa cruz"
+     ]
+    },
+    {
+     "name": "Josh Warrington",
+     "pts": 30,
+     "alt": [
+      "warrington"
+     ]
+    },
+    {
+     "name": "Jamel Herring",
+     "pts": 70,
+     "alt": [
+      "herring"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Olympics",
+   "prompt": "Name a rower who won an Olympic medal for Ireland at Tokyo 2020 or Paris 2024",
+   "answers": [
+    {
+     "name": "Paul O'Donovan",
+     "pts": 10,
+     "alt": [
+      "paul odonovan",
+      "odonovan"
+     ]
+    },
+    {
+     "name": "Fintan McCarthy",
+     "pts": 15,
+     "alt": [
+      "mccarthy"
+     ]
+    },
+    {
+     "name": "Philip Doyle",
+     "pts": 45,
+     "alt": [
+      "phil doyle",
+      "doyle"
+     ]
+    },
+    {
+     "name": "Daire Lynch",
+     "pts": 50,
+     "alt": [
+      "lynch"
+     ]
+    },
+    {
+     "name": "Aifric Keogh",
+     "pts": 65,
+     "alt": [
+      "keogh"
+     ]
+    },
+    {
+     "name": "Eimear Lambe",
+     "pts": 70,
+     "alt": [
+      "lambe"
+     ]
+    },
+    {
+     "name": "Fiona Murtagh",
+     "pts": 65,
+     "alt": [
+      "murtagh"
+     ]
+    },
+    {
+     "name": "Emily Hegarty",
+     "pts": 75,
+     "alt": [
+      "hegarty"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a player who was Ireland's appointed tournament captain at a men's Rugby World Cup (1987 to 2023)",
+   "answers": [
+    {
+     "name": "Johnny Sexton",
+     "pts": 10,
+     "alt": [
+      "jonathan sexton",
+      "sexton"
+     ]
+    },
+    {
+     "name": "Brian O'Driscoll",
+     "pts": 15,
+     "alt": [
+      "bod",
+      "brian odriscoll",
+      "odriscoll"
+     ]
+    },
+    {
+     "name": "Paul O'Connell",
+     "pts": 20,
+     "alt": [
+      "paul oconnell",
+      "oconnell",
+      "paulie"
+     ]
+    },
+    {
+     "name": "Rory Best",
+     "pts": 20,
+     "alt": [
+      "best"
+     ]
+    },
+    {
+     "name": "Keith Wood",
+     "pts": 35,
+     "alt": [
+      "wood",
+      "woody"
+     ]
+    },
+    {
+     "name": "Donal Lenihan",
+     "pts": 70,
+     "alt": [
+      "lenihan"
+     ]
+    },
+    {
+     "name": "Dion O'Cuinneagain",
+     "pts": 85,
+     "alt": [
+      "dion ocuinneagain",
+      "ocuinneagain"
+     ]
+    },
+    {
+     "name": "Phillip Matthews",
+     "pts": 90,
+     "alt": [
+      "philip matthews",
+      "matthews"
+     ]
+    },
+    {
+     "name": "Terry Kingston",
+     "pts": 95,
+     "alt": [
+      "kingston"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a country the Republic of Ireland played at the 1994 World Cup",
+   "answers": [
+    {
+     "name": "Italy",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Netherlands",
+     "pts": 30,
+     "alt": [
+      "holland",
+      "the netherlands",
+      "dutch"
+     ]
+    },
+    {
+     "name": "Mexico",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Norway",
+     "pts": 50,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Golf",
+   "prompt": "Name a golf course or resort that hosted the men's Irish Open from 2015 to 2025",
+   "answers": [
+    {
+     "name": "The K Club",
+     "pts": 15,
+     "alt": [
+      "k club",
+      "kildare club"
+     ]
+    },
+    {
+     "name": "Royal County Down",
+     "pts": 20,
+     "alt": [
+      "county down",
+      "newcastle"
+     ]
+    },
+    {
+     "name": "Lahinch",
+     "pts": 25,
+     "alt": [
+      "lahinch golf club"
+     ]
+    },
+    {
+     "name": "Mount Juliet",
+     "pts": 40,
+     "alt": [
+      "mt juliet"
+     ]
+    },
+    {
+     "name": "Portstewart",
+     "pts": 50,
+     "alt": [
+      "portstewart golf club"
+     ]
+    },
+    {
+     "name": "Ballyliffin",
+     "pts": 55,
+     "alt": [
+      "ballyliffin golf club",
+      "glashedy"
+     ]
+    },
+    {
+     "name": "Galgorm",
+     "pts": 75,
+     "alt": [
+      "galgorm castle",
+      "galgorm resort"
+     ]
+    }
+   ]
+  }
+ ]
+}
