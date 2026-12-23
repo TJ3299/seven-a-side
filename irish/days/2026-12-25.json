@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-25",
+ "theme": "Christmas crackers",
+ "blurb": "Happy Christmas! Seven crackers to pull after dinner, from festive green jerseys to a Grand Slam sealed in the snow.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name an Irish county whose traditional GAA colours include green",
+   "answers": [
+    {
+     "name": "Kerry",
+     "pts": 10,
+     "alt": [
+      "the kingdom"
+     ]
+    },
+    {
+     "name": "Mayo",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Meath",
+     "pts": 15,
+     "alt": [
+      "the royals"
+     ]
+    },
+    {
+     "name": "Limerick",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Donegal",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Offaly",
+     "pts": 30,
+     "alt": [
+      "the faithful"
+     ]
+    },
+    {
+     "name": "Fermanagh",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Leitrim",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Carlow",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name an Ireland try scorer in the 2018 Grand Slam decider against England at Twickenham",
+   "answers": [
+    {
+     "name": "Jacob Stockdale",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Garry Ringrose",
+     "pts": 45,
+     "alt": [
+      "gary ringrose"
+     ]
+    },
+    {
+     "name": "CJ Stander",
+     "pts": 50,
+     "alt": [
+      "c j stander",
+      "christiaan stander"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name a horse that won the big Christmas chase at Leopardstown, the Savills Chase (formerly the Lexus), from 2015 to 2024",
+   "answers": [
+    {
+     "name": "Galopin Des Champs",
+     "pts": 15,
+     "alt": [
+      "galopin",
+      "galopin de champs"
+     ]
+    },
+    {
+     "name": "A Plus Tard",
+     "pts": 30,
+     "alt": [
+      "aplus tard"
+     ]
+    },
+    {
+     "name": "Kemboy",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "Delta Work",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Conflated",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Galvin",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Road To Respect",
+     "pts": 65,
+     "alt": []
+    },
+    {
+     "name": "Don Poli",
+     "pts": 75,
+     "alt": []
+    },
+    {
+     "name": "Outlander",
+     "pts": 80,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Golf",
+   "prompt": "Name a year Europe won the Ryder Cup in the United States (up to 2025)",
+   "answers": [
+    {
+     "name": "2012",
+     "pts": 15,
+     "alt": [
+      "medinah"
+     ]
+    },
+    {
+     "name": "2025",
+     "pts": 15,
+     "alt": [
+      "bethpage"
+     ]
+    },
+    {
+     "name": "2004",
+     "pts": 40,
+     "alt": [
+      "oakland hills"
+     ]
+    },
+    {
+     "name": "1987",
+     "pts": 60,
+     "alt": [
+      "muirfield village"
+     ]
+    },
+    {
+     "name": "1995",
+     "pts": 65,
+     "alt": [
+      "oak hill"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a Republic of Ireland goalscorer at Euro 1988, Euro 2012 or Euro 2016",
+   "answers": [
+    {
+     "name": "Robbie Brady",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Ray Houghton",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Ronnie Whelan",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Wes Hoolahan",
+     "pts": 35,
+     "alt": [
+      "wesley hoolahan"
+     ]
+    },
+    {
+     "name": "Sean St Ledger",
+     "pts": 75,
+     "alt": [
+      "st ledger",
+      "saint ledger",
+      "sean saint ledger",
+      "st leger"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name a British boxer Steve Collins beat twice in world title fights",
+   "answers": [
+    {
+     "name": "Chris Eubank",
+     "pts": 15,
+     "alt": [
+      "chris eubank sr",
+      "eubank senior"
+     ]
+    },
+    {
+     "name": "Nigel Benn",
+     "pts": 25,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Cycling",
+   "prompt": "Name one of the four classification jerseys worn at the modern Tour de France",
+   "answers": [
+    {
+     "name": "Yellow",
+     "pts": 10,
+     "alt": [
+      "yellow jersey",
+      "maillot jaune"
+     ]
+    },
+    {
+     "name": "Polka dot",
+     "pts": 20,
+     "alt": [
+      "polka dot jersey",
+      "polkadot",
+      "polka dots",
+      "king of the mountains",
+      "red and white",
+      "spotted"
+     ]
+    },
+    {
+     "name": "Green",
+     "pts": 20,
+     "alt": [
+      "green jersey",
+      "maillot vert"
+     ]
+    },
+    {
+     "name": "White",
+     "pts": 45,
+     "alt": [
+      "white jersey",
+      "maillot blanc"
+     ]
+    }
+   ]
+  }
+ ]
+}
