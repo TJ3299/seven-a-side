@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-26",
+ "theme": "The Wren Day",
+ "blurb": "Shake off the turkey for St Stephen's Day: festive racing, some actual boxing on Boxing Day and a few old favourites from the couch.",
+ "questions": [
+  {
+   "tag": "Racing",
+   "prompt": "Name a racecourse on the island of Ireland that raced on St Stephen's Day 2024",
+   "answers": [
+    {
+     "name": "Leopardstown",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Limerick",
+     "pts": 25,
+     "alt": [
+      "greenmount park",
+      "greenmount"
+     ]
+    },
+    {
+     "name": "Down Royal",
+     "pts": 50,
+     "alt": [
+      "the maze",
+      "lisburn"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name an Irish boxer who won gold at the senior (elite) World Amateur Championships, men's or women's (up to 2022)",
+   "answers": [
+    {
+     "name": "Katie Taylor",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Kellie Harrington",
+     "pts": 20,
+     "alt": [
+      "kelly harrington"
+     ]
+    },
+    {
+     "name": "Michael Conlan",
+     "pts": 35,
+     "alt": [
+      "mick conlan"
+     ]
+    },
+    {
+     "name": "Amy Broadhurst",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Lisa O'Rourke",
+     "pts": 75,
+     "alt": [
+      "lisa orourke",
+      "o'rourke",
+      "orourke"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name a county Tipperary beat in an All-Ireland senior hurling final from 2001 to 2025",
+   "answers": [
+    {
+     "name": "Kilkenny",
+     "pts": 10,
+     "alt": [
+      "the cats"
+     ]
+    },
+    {
+     "name": "Cork",
+     "pts": 20,
+     "alt": [
+      "the rebels"
+     ]
+    },
+    {
+     "name": "Galway",
+     "pts": 60,
+     "alt": [
+      "the tribesmen"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a senior club Damien Duff played for",
+   "answers": [
+    {
+     "name": "Chelsea",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Blackburn Rovers",
+     "pts": 15,
+     "alt": [
+      "blackburn"
+     ]
+    },
+    {
+     "name": "Newcastle United",
+     "pts": 30,
+     "alt": [
+      "newcastle"
+     ]
+    },
+    {
+     "name": "Fulham",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Shamrock Rovers",
+     "pts": 65,
+     "alt": [
+      "rovers",
+      "hoops"
+     ]
+    },
+    {
+     "name": "Melbourne City",
+     "pts": 80,
+     "alt": [
+      "melbourne"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a South African team that plays in the United Rugby Championship (2025/26 season)",
+   "answers": [
+    {
+     "name": "Bulls",
+     "pts": 15,
+     "alt": [
+      "the bulls",
+      "blue bulls",
+      "vodacom bulls",
+      "pretoria"
+     ]
+    },
+    {
+     "name": "Stormers",
+     "pts": 15,
+     "alt": [
+      "the stormers",
+      "dhl stormers",
+      "western province",
+      "cape town"
+     ]
+    },
+    {
+     "name": "Sharks",
+     "pts": 25,
+     "alt": [
+      "the sharks",
+      "hollywoodbets sharks",
+      "natal sharks",
+      "durban"
+     ]
+    },
+    {
+     "name": "Lions",
+     "pts": 35,
+     "alt": [
+      "the lions",
+      "golden lions",
+      "johannesburg"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Cycling",
+   "prompt": "Name an Irish rider who has won the green jersey (points classification) at the Tour de France",
+   "answers": [
+    {
+     "name": "Sean Kelly",
+     "pts": 10,
+     "alt": [
+      "kelly"
+     ]
+    },
+    {
+     "name": "Sam Bennett",
+     "pts": 30,
+     "alt": [
+      "bennett"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Snooker",
+   "prompt": "Name a player who beat Ken Doherty in a World Snooker Championship final",
+   "answers": [
+    {
+     "name": "John Higgins",
+     "pts": 35,
+     "alt": [
+      "higgins"
+     ]
+    },
+    {
+     "name": "Mark Williams",
+     "pts": 45,
+     "alt": [
+      "mark j williams",
+      "williams"
+     ]
+    }
+   ]
+  }
+ ]
+}
