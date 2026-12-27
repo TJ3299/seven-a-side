@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-28",
+ "theme": "So near, so far",
+ "blurb": "The nearly days: beaten finalists, play-off heartbreak and medals of the other colours.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a county that beat Mayo in an All-Ireland senior football final from 1989 to 2021",
+   "answers": [
+    {
+     "name": "Dublin",
+     "pts": 10,
+     "alt": [
+      "the dubs",
+      "dubs"
+     ]
+    },
+    {
+     "name": "Kerry",
+     "pts": 20,
+     "alt": [
+      "the kingdom"
+     ]
+    },
+    {
+     "name": "Donegal",
+     "pts": 30,
+     "alt": [
+      "tir chonaill"
+     ]
+    },
+    {
+     "name": "Meath",
+     "pts": 40,
+     "alt": [
+      "the royals"
+     ]
+    },
+    {
+     "name": "Tyrone",
+     "pts": 35,
+     "alt": [
+      "the red hands",
+      "red hand county"
+     ]
+    },
+    {
+     "name": "Cork",
+     "pts": 75,
+     "alt": [
+      "the rebels"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a country that has lost a men's Rugby World Cup final (1987 to 2023)",
+   "answers": [
+    {
+     "name": "France",
+     "pts": 15,
+     "alt": [
+      "les bleus"
+     ]
+    },
+    {
+     "name": "England",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "New Zealand",
+     "pts": 25,
+     "alt": [
+      "all blacks",
+      "nz"
+     ]
+    },
+    {
+     "name": "Australia",
+     "pts": 45,
+     "alt": [
+      "wallabies",
+      "the wallabies"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a country that beat the Republic of Ireland in a World Cup or European Championship play-off tie, including on away goals or penalties (up to 2021)",
+   "answers": [
+    {
+     "name": "France",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Denmark",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Netherlands",
+     "pts": 35,
+     "alt": [
+      "holland",
+      "the dutch"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "Slovakia",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "Turkey",
+     "pts": 50,
+     "alt": [
+      "turkiye"
+     ]
+    },
+    {
+     "name": "Spain",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Golf",
+   "prompt": "Name a men's major in which Rory McIlroy has finished second or tied for second (up to 2025)",
+   "answers": [
+    {
+     "name": "US Open",
+     "pts": 15,
+     "alt": [
+      "u s open",
+      "united states open",
+      "american open"
+     ]
+    },
+    {
+     "name": "The Masters",
+     "pts": 40,
+     "alt": [
+      "masters",
+      "us masters",
+      "augusta"
+     ]
+    },
+    {
+     "name": "The Open Championship",
+     "pts": 50,
+     "alt": [
+      "open",
+      "british open",
+      "open championship"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Snooker",
+   "prompt": "Name a player who lost a World Snooker Championship final to Stephen Hendry",
+   "answers": [
+    {
+     "name": "Jimmy White",
+     "pts": 10,
+     "alt": [
+      "whirlwind",
+      "the whirlwind"
+     ]
+    },
+    {
+     "name": "Mark Williams",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "Peter Ebdon",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Nigel Bond",
+     "pts": 80,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name a boxer who beat Limerick's Andy Lee in his professional career",
+   "answers": [
+    {
+     "name": "Billy Joe Saunders",
+     "pts": 20,
+     "alt": [
+      "bjs",
+      "billy joe"
+     ]
+    },
+    {
+     "name": "Julio Cesar Chavez Jr",
+     "pts": 40,
+     "alt": [
+      "chavez",
+      "chavez jr",
+      "chavez junior",
+      "julio cesar chavez",
+      "julio cesar chavez junior"
+     ]
+    },
+    {
+     "name": "Brian Vera",
+     "pts": 80,
+     "alt": [
+      "bryan vera"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Olympics",
+   "prompt": "Name an Irish athlete who won an Olympic bronze medal at Tokyo 2020 or Paris 2024, including crew members",
+   "answers": [
+    {
+     "name": "Daniel Wiffen",
+     "pts": 20,
+     "alt": [
+      "dan wiffen"
+     ]
+    },
+    {
+     "name": "Mona McSharry",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Aidan Walsh",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "Philip Doyle",
+     "pts": 45,
+     "alt": [
+      "phil doyle"
+     ]
+    },
+    {
+     "name": "Daire Lynch",
+     "pts": 50,
+     "alt": [
+      "dara lynch"
+     ]
+    },
+    {
+     "name": "Aifric Keogh",
+     "pts": 65,
+     "alt": []
+    },
+    {
+     "name": "Eimear Lambe",
+     "pts": 70,
+     "alt": []
+    },
+    {
+     "name": "Fiona Murtagh",
+     "pts": 70,
+     "alt": []
+    },
+    {
+     "name": "Emily Hegarty",
+     "pts": 75,
+     "alt": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-27",
+ "theme": "Back to the Nineties",
+ "blurb": "Ten years of Riverdance, Italia 90 hangovers and hurling's great revolution. How much of the 1990s stuck?",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a county that won the All-Ireland senior hurling title in the 1990s (1990 to 1999)",
+   "answers": [
+    {
+     "name": "Clare",
+     "pts": 15,
+     "alt": [
+      "the banner"
+     ]
+    },
+    {
+     "name": "Wexford",
+     "pts": 20,
+     "alt": [
+      "the yellowbellies",
+      "yellow bellies"
+     ]
+    },
+    {
+     "name": "Offaly",
+     "pts": 25,
+     "alt": [
+      "the faithful county",
+      "faithful"
+     ]
+    },
+    {
+     "name": "Kilkenny",
+     "pts": 30,
+     "alt": [
+      "the cats"
+     ]
+    },
+    {
+     "name": "Cork",
+     "pts": 45,
+     "alt": [
+      "the rebels"
+     ]
+    },
+    {
+     "name": "Tipperary",
+     "pts": 60,
+     "alt": [
+      "tipp",
+      "the premier county"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name a county that won the All-Ireland senior football title in the 1990s (1990 to 1999)",
+   "answers": [
+    {
+     "name": "Meath",
+     "pts": 15,
+     "alt": [
+      "the royals",
+      "the royal county"
+     ]
+    },
+    {
+     "name": "Dublin",
+     "pts": 20,
+     "alt": [
+      "the dubs",
+      "dubs"
+     ]
+    },
+    {
+     "name": "Kerry",
+     "pts": 25,
+     "alt": [
+      "the kingdom"
+     ]
+    },
+    {
+     "name": "Donegal",
+     "pts": 30,
+     "alt": [
+      "tir chonaill"
+     ]
+    },
+    {
+     "name": "Down",
+     "pts": 35,
+     "alt": [
+      "the mournemen"
+     ]
+    },
+    {
+     "name": "Galway",
+     "pts": 40,
+     "alt": [
+      "the tribesmen"
+     ]
+    },
+    {
+     "name": "Derry",
+     "pts": 50,
+     "alt": [
+      "the oak leaf county",
+      "oak leaf"
+     ]
+    },
+    {
+     "name": "Cork",
+     "pts": 70,
+     "alt": [
+      "the rebels"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a club that won the League of Ireland Premier Division in a season ending from 1990 to 1999",
+   "answers": [
+    {
+     "name": "Shamrock Rovers",
+     "pts": 25,
+     "alt": [
+      "rovers",
+      "the hoops"
+     ]
+    },
+    {
+     "name": "St Patrick's Athletic",
+     "pts": 20,
+     "alt": [
+      "st pats",
+      "pats",
+      "saint patricks athletic",
+      "st patricks",
+      "st pats athletic"
+     ]
+    },
+    {
+     "name": "Dundalk",
+     "pts": 30,
+     "alt": [
+      "the lilywhites"
+     ]
+    },
+    {
+     "name": "Shelbourne",
+     "pts": 35,
+     "alt": [
+      "shels"
+     ]
+    },
+    {
+     "name": "Derry City",
+     "pts": 45,
+     "alt": [
+      "derry",
+      "candystripes"
+     ]
+    },
+    {
+     "name": "Cork City",
+     "pts": 50,
+     "alt": [
+      "cork"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name a boxer from the island of Ireland who held a WBA, WBC, IBF or WBO world title in the 1990s",
+   "answers": [
+    {
+     "name": "Steve Collins",
+     "pts": 10,
+     "alt": [
+      "stephen collins",
+      "celtic warrior",
+      "the celtic warrior"
+     ]
+    },
+    {
+     "name": "Wayne McCullough",
+     "pts": 30,
+     "alt": [
+      "pocket rocket",
+      "the pocket rocket"
+     ]
+    },
+    {
+     "name": "Dave McAuley",
+     "pts": 75,
+     "alt": [
+      "dave boy mcauley",
+      "mcauley",
+      "mcaulay"
+     ]
+    },
+    {
+     "name": "Eamonn Loughran",
+     "pts": 85,
+     "alt": [
+      "eamon loughran"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name an Irish-trained horse that won the Aintree Grand National, Cheltenham Gold Cup or Champion Hurdle in the 1990s",
+   "answers": [
+    {
+     "name": "Istabraq",
+     "pts": 10,
+     "alt": [
+      "istabrak"
+     ]
+    },
+    {
+     "name": "Bobbyjo",
+     "pts": 45,
+     "alt": [
+      "bobby jo"
+     ]
+    },
+    {
+     "name": "Imperial Call",
+     "pts": 60,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Snooker",
+   "prompt": "Name a player who won the World Snooker Championship in the 1990s (1990 to 1999)",
+   "answers": [
+    {
+     "name": "Ken Doherty",
+     "pts": 10,
+     "alt": [
+      "crafty ken"
+     ]
+    },
+    {
+     "name": "Stephen Hendry",
+     "pts": 15,
+     "alt": [
+      "steven hendry"
+     ]
+    },
+    {
+     "name": "John Higgins",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "John Parrott",
+     "pts": 65,
+     "alt": [
+      "parrot"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a team Ireland played at the 1991 or 1995 Rugby World Cup",
+   "answers": [
+    {
+     "name": "Australia",
+     "pts": 20,
+     "alt": [
+      "the wallabies",
+      "wallabies"
+     ]
+    },
+    {
+     "name": "New Zealand",
+     "pts": 20,
+     "alt": [
+      "all blacks",
+      "nz"
+     ]
+    },
+    {
+     "name": "France",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Scotland",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Wales",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "Japan",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Zimbabwe",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  }
+ ]
+}

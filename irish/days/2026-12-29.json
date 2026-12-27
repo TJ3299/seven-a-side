@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-29",
+ "theme": "Making it abroad",
+ "blurb": "Passports at the ready: Irish wins, medals and careers made a long way from home.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name an Irishman who won the AFL (Aussie Rules) men's premiership, up to 2024",
+   "answers": [
+    {
+     "name": "Tadhg Kennelly",
+     "pts": 15,
+     "alt": [
+      "tadgh kennelly",
+      "tadhg kennely"
+     ]
+    },
+    {
+     "name": "Zach Tuohy",
+     "pts": 35,
+     "alt": [
+      "zac tuohy",
+      "touhy"
+     ]
+    },
+    {
+     "name": "Conor McKenna",
+     "pts": 35,
+     "alt": [
+      "connor mckenna"
+     ]
+    },
+    {
+     "name": "Mark O'Connor",
+     "pts": 45,
+     "alt": [
+      "mark oconnor",
+      "oconnor",
+      "o'connor"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Cycling",
+   "prompt": "Name an Irish rider who has worn the yellow jersey at the Tour de France (up to 2025)",
+   "answers": [
+    {
+     "name": "Stephen Roche",
+     "pts": 10,
+     "alt": [
+      "steven roche"
+     ]
+    },
+    {
+     "name": "Sean Kelly",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Ben Healy",
+     "pts": 20,
+     "alt": [
+      "ben healey"
+     ]
+    },
+    {
+     "name": "Shay Elliott",
+     "pts": 70,
+     "alt": [
+      "seamus elliott",
+      "shay elliot",
+      "elliot"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name an English or Italian club Liam Brady played for in his senior career",
+   "answers": [
+    {
+     "name": "Arsenal",
+     "pts": 10,
+     "alt": [
+      "the gunners"
+     ]
+    },
+    {
+     "name": "Juventus",
+     "pts": 15,
+     "alt": [
+      "juve"
+     ]
+    },
+    {
+     "name": "Inter Milan",
+     "pts": 40,
+     "alt": [
+      "inter",
+      "internazionale"
+     ]
+    },
+    {
+     "name": "West Ham United",
+     "pts": 40,
+     "alt": [
+      "west ham",
+      "the hammers"
+     ]
+    },
+    {
+     "name": "Sampdoria",
+     "pts": 45,
+     "alt": [
+      "samp"
+     ]
+    },
+    {
+     "name": "Ascoli",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name an Irish-trained horse that won the Melbourne Cup (up to 2025)",
+   "answers": [
+    {
+     "name": "Vintage Crop",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Media Puzzle",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Rekindling",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Twilight Payment",
+     "pts": 65,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Olympics",
+   "prompt": "Name an athlete who won a medal for Ireland at the London 2012 Olympics, including a medal awarded later",
+   "answers": [
+    {
+     "name": "Katie Taylor",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Michael Conlan",
+     "pts": 30,
+     "alt": [
+      "mick conlan"
+     ]
+    },
+    {
+     "name": "Paddy Barnes",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "John Joe Nevin",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Cian O'Connor",
+     "pts": 55,
+     "alt": [
+      "cian oconnor",
+      "oconnor",
+      "o'connor"
+     ]
+    },
+    {
+     "name": "Rob Heffernan",
+     "pts": 65,
+     "alt": [
+      "robert heffernan"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Cricket",
+   "prompt": "Name a team Ireland played at the 2007 Cricket World Cup in the Caribbean",
+   "answers": [
+    {
+     "name": "Pakistan",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "West Indies",
+     "pts": 25,
+     "alt": [
+      "windies"
+     ]
+    },
+    {
+     "name": "England",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Australia",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Bangladesh",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "New Zealand",
+     "pts": 45,
+     "alt": [
+      "black caps",
+      "nz"
+     ]
+    },
+    {
+     "name": "South Africa",
+     "pts": 45,
+     "alt": [
+      "proteas"
+     ]
+    },
+    {
+     "name": "Zimbabwe",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Sri Lanka",
+     "pts": 55,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a team Leinster beat in a Heineken Cup / Champions Cup final (up to 2025)",
+   "answers": [
+    {
+     "name": "Northampton Saints",
+     "pts": 15,
+     "alt": [
+      "northampton",
+      "saints"
+     ]
+    },
+    {
+     "name": "Leicester Tigers",
+     "pts": 25,
+     "alt": [
+      "leicester",
+      "tigers"
+     ]
+    },
+    {
+     "name": "Ulster",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Racing 92",
+     "pts": 40,
+     "alt": [
+      "racing",
+      "racing metro"
+     ]
+    }
+   ]
+  }
+ ]
+}
