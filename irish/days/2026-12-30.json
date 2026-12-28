@@ -1,0 +1,349 @@
+{
+ "date": "2026-12-30",
+ "theme": "What's in a name",
+ "blurb": "Nicknames, namesakes and a bit of letter counting: every question today has a name to play with.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name an Irish county with exactly five letters in its name",
+   "answers": [
+    {
+     "name": "Kerry",
+     "pts": 10,
+     "alt": [
+      "the kingdom"
+     ]
+    },
+    {
+     "name": "Clare",
+     "pts": 20,
+     "alt": [
+      "the banner"
+     ]
+    },
+    {
+     "name": "Meath",
+     "pts": 25,
+     "alt": [
+      "the royals"
+     ]
+    },
+    {
+     "name": "Derry",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Cavan",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Sligo",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "Louth",
+     "pts": 50,
+     "alt": [
+      "the wee county"
+     ]
+    },
+    {
+     "name": "Laois",
+     "pts": 55,
+     "alt": [
+      "leix"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name a person who has a stand or terrace at Croke Park named after them",
+   "answers": [
+    {
+     "name": "Michael Hogan",
+     "pts": 10,
+     "alt": [
+      "hogan",
+      "hogan stand",
+      "mick hogan"
+     ]
+    },
+    {
+     "name": "Michael Cusack",
+     "pts": 15,
+     "alt": [
+      "cusack",
+      "cusack stand"
+     ]
+    },
+    {
+     "name": "Maurice Davin",
+     "pts": 40,
+     "alt": [
+      "davin",
+      "davin stand"
+     ]
+    },
+    {
+     "name": "Pat Nally",
+     "pts": 60,
+     "alt": [
+      "nally",
+      "nally terrace",
+      "nally stand",
+      "p w nally"
+     ]
+    },
+    {
+     "name": "Frank Dineen",
+     "pts": 100,
+     "alt": [
+      "dineen",
+      "dineen hill 16",
+      "frank brazil dineen"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a Welsh team that plays in the United Rugby Championship (2025/26 season)",
+   "answers": [
+    {
+     "name": "Ospreys",
+     "pts": 20,
+     "alt": [
+      "the ospreys"
+     ]
+    },
+    {
+     "name": "Scarlets",
+     "pts": 25,
+     "alt": [
+      "the scarlets",
+      "llanelli"
+     ]
+    },
+    {
+     "name": "Cardiff",
+     "pts": 25,
+     "alt": [
+      "cardiff rugby",
+      "cardiff blues"
+     ]
+    },
+    {
+     "name": "Dragons",
+     "pts": 40,
+     "alt": [
+      "the dragons",
+      "dragons rfc",
+      "newport gwent dragons"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a 2025 League of Ireland club (Premier or First Division) with Rovers, City, United or Town in its name",
+   "answers": [
+    {
+     "name": "Shamrock Rovers",
+     "pts": 10,
+     "alt": [
+      "shamrock",
+      "rovers",
+      "hoops"
+     ]
+    },
+    {
+     "name": "Cork City",
+     "pts": 20,
+     "alt": [
+      "cork"
+     ]
+    },
+    {
+     "name": "Derry City",
+     "pts": 20,
+     "alt": [
+      "derry"
+     ]
+    },
+    {
+     "name": "Sligo Rovers",
+     "pts": 25,
+     "alt": [
+      "sligo",
+      "bit o red"
+     ]
+    },
+    {
+     "name": "Galway United",
+     "pts": 35,
+     "alt": [
+      "galway"
+     ]
+    },
+    {
+     "name": "Drogheda United",
+     "pts": 40,
+     "alt": [
+      "drogheda",
+      "drogs"
+     ]
+    },
+    {
+     "name": "Longford Town",
+     "pts": 60,
+     "alt": [
+      "longford"
+     ]
+    },
+    {
+     "name": "Athlone Town",
+     "pts": 65,
+     "alt": [
+      "athlone"
+     ]
+    },
+    {
+     "name": "Treaty United",
+     "pts": 85,
+     "alt": [
+      "treaty"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name an Irish-trained horse that won the Champion Hurdle from 2000 to 2025",
+   "answers": [
+    {
+     "name": "Istabraq",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Honeysuckle",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Hurricane Fly",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Faugheen",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Annie Power",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "State Man",
+     "pts": 40,
+     "alt": [
+      "stateman"
+     ]
+    },
+    {
+     "name": "Hardy Eustace",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Brave Inca",
+     "pts": 55,
+     "alt": []
+    },
+    {
+     "name": "Jezki",
+     "pts": 65,
+     "alt": []
+    },
+    {
+     "name": "Espoir d'Allen",
+     "pts": 80,
+     "alt": [
+      "espoir dallen"
+     ]
+    },
+    {
+     "name": "Sublimity",
+     "pts": 95,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name a boxer who beat Barry McGuigan, the Clones Cyclone, in his professional career",
+   "answers": [
+    {
+     "name": "Steve Cruz",
+     "pts": 25,
+     "alt": [
+      "steven cruz",
+      "stevie cruz"
+     ]
+    },
+    {
+     "name": "Jim McDonnell",
+     "pts": 65,
+     "alt": [
+      "jimmy mcdonnell",
+      "mcdonnell"
+     ]
+    },
+    {
+     "name": "Peter Eubank",
+     "pts": 90,
+     "alt": [
+      "peter eubanks",
+      "eubank",
+      "eubanks"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Snooker",
+   "prompt": "Name one of the three snooker players known as the Class of '92",
+   "answers": [
+    {
+     "name": "Ronnie O'Sullivan",
+     "pts": 10,
+     "alt": [
+      "ronnie osullivan",
+      "ronnie",
+      "the rocket"
+     ]
+    },
+    {
+     "name": "John Higgins",
+     "pts": 30,
+     "alt": [
+      "wizard of wishaw"
+     ]
+    },
+    {
+     "name": "Mark Williams",
+     "pts": 40,
+     "alt": [
+      "welsh potting machine"
+     ]
+    }
+   ]
+  }
+ ]
+}
