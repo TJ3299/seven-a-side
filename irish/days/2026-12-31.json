@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-31",
+ "theme": "Auld lang syne",
+ "blurb": "Fond farewells and old acquaintances to see out the year, one last time before the bells.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a county that played in an All-Ireland senior football final from 2021 to 2025",
+   "answers": [
+    {
+     "name": "Kerry",
+     "pts": 10,
+     "alt": [
+      "the kingdom"
+     ]
+    },
+    {
+     "name": "Dublin",
+     "pts": 15,
+     "alt": [
+      "the dubs",
+      "dubs"
+     ]
+    },
+    {
+     "name": "Armagh",
+     "pts": 20,
+     "alt": [
+      "orchard county"
+     ]
+    },
+    {
+     "name": "Donegal",
+     "pts": 30,
+     "alt": [
+      "tir chonaill"
+     ]
+    },
+    {
+     "name": "Galway",
+     "pts": 35,
+     "alt": [
+      "the tribesmen"
+     ]
+    },
+    {
+     "name": "Mayo",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "Tyrone",
+     "pts": 55,
+     "alt": [
+      "red hand"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name one of the three Ireland centurions who played their last Test against Italy in Rome in March 2025",
+   "answers": [
+    {
+     "name": "Peter O'Mahony",
+     "pts": 15,
+     "alt": [
+      "peter omahony",
+      "pom",
+      "omahony"
+     ]
+    },
+    {
+     "name": "Conor Murray",
+     "pts": 20,
+     "alt": [
+      "murray"
+     ]
+    },
+    {
+     "name": "Cian Healy",
+     "pts": 35,
+     "alt": [
+      "healy"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name an Irish-trained horse that won the Queen Mother Champion Chase at Cheltenham from 2010 to 2025",
+   "answers": [
+    {
+     "name": "Energumene",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Marine Nationale",
+     "pts": 25,
+     "alt": [
+      "marine national"
+     ]
+    },
+    {
+     "name": "Sizing Europe",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "Captain Guinness",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "Put The Kettle On",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Big Zeb",
+     "pts": 70,
+     "alt": []
+    },
+    {
+     "name": "Special Tiara",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Golf",
+   "prompt": "Name a man who has played golf for Ireland at the Olympics (Rio 2016 to Paris 2024)",
+   "answers": [
+    {
+     "name": "Rory McIlroy",
+     "pts": 10,
+     "alt": [
+      "rory",
+      "mcilroy"
+     ]
+    },
+    {
+     "name": "Shane Lowry",
+     "pts": 15,
+     "alt": [
+      "lowry"
+     ]
+    },
+    {
+     "name": "Padraig Harrington",
+     "pts": 50,
+     "alt": [
+      "harrington",
+      "paddy harrington"
+     ]
+    },
+    {
+     "name": "Seamus Power",
+     "pts": 70,
+     "alt": [
+      "power"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Olympics",
+   "prompt": "Name an athlete who ran for Ireland in the final when the mixed 4x400m relay team won European gold in Rome in 2024",
+   "answers": [
+    {
+     "name": "Rhasidat Adeleke",
+     "pts": 10,
+     "alt": [
+      "adeleke",
+      "rhasidat"
+     ]
+    },
+    {
+     "name": "Sharlene Mawdsley",
+     "pts": 25,
+     "alt": [
+      "mawdsley",
+      "sharlene"
+     ]
+    },
+    {
+     "name": "Thomas Barr",
+     "pts": 40,
+     "alt": [
+      "barr",
+      "tom barr"
+     ]
+    },
+    {
+     "name": "Chris O'Donnell",
+     "pts": 75,
+     "alt": [
+      "christopher odonnell",
+      "chris odonnell",
+      "odonnell"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a country in the Republic of Ireland men's qualifying group for the 2026 World Cup",
+   "answers": [
+    {
+     "name": "Portugal",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Hungary",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Armenia",
+     "pts": 35,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name a boxer who beat Dublin's Bernard Dunne in his professional career",
+   "answers": [
+    {
+     "name": "Kiko Martinez",
+     "pts": 35,
+     "alt": [
+      "martinez",
+      "kiko"
+     ]
+    },
+    {
+     "name": "Poonsawat Kratingdaenggym",
+     "pts": 70,
+     "alt": [
+      "poonsawat",
+      "kratingdaenggym",
+      "poonsawat kratingdaeng gym"
+     ]
+    }
+   ]
+  }
+ ]
+}
