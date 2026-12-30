@@ -1,0 +1,499 @@
+{
+ "date": "2027-01-01",
+ "theme": "Number ones",
+ "blurb": "The first of the first: goalkeepers in the number one jersey, champions and chart-toppers to start the new year.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a goalkeeper who started for the winning team in an All-Ireland senior football final from 2010 to 2025",
+   "answers": [
+    {
+     "name": "Stephen Cluxton",
+     "pts": 10,
+     "alt": [
+      "cluxton"
+     ]
+    },
+    {
+     "name": "Shane Ryan",
+     "pts": 30,
+     "alt": [
+      "ryan"
+     ]
+    },
+    {
+     "name": "Niall Morgan",
+     "pts": 35,
+     "alt": [
+      "morgan"
+     ]
+    },
+    {
+     "name": "Paul Durcan",
+     "pts": 45,
+     "alt": [
+      "durcan",
+      "papa durcan"
+     ]
+    },
+    {
+     "name": "Blaine Hughes",
+     "pts": 55,
+     "alt": [
+      "hughes"
+     ]
+    },
+    {
+     "name": "Brian Kelly",
+     "pts": 75,
+     "alt": [
+      "kelly"
+     ]
+    },
+    {
+     "name": "Alan Quirke",
+     "pts": 90,
+     "alt": [
+      "quirke"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "GAA",
+   "prompt": "Name a goalkeeper who started for the winning team in an All-Ireland senior hurling final from 2010 to 2025",
+   "answers": [
+    {
+     "name": "Nickie Quaid",
+     "pts": 10,
+     "alt": [
+      "quaid",
+      "nicky quaid"
+     ]
+    },
+    {
+     "name": "Eoin Murphy",
+     "pts": 20,
+     "alt": [
+      "murphy",
+      "owen murphy"
+     ]
+    },
+    {
+     "name": "Brendan Cummins",
+     "pts": 30,
+     "alt": [
+      "cummins"
+     ]
+    },
+    {
+     "name": "Rhys Shelly",
+     "pts": 35,
+     "alt": [
+      "shelly",
+      "rhys shelley"
+     ]
+    },
+    {
+     "name": "Eibhear Quilligan",
+     "pts": 45,
+     "alt": [
+      "quilligan",
+      "eibhear"
+     ]
+    },
+    {
+     "name": "Colm Callanan",
+     "pts": 55,
+     "alt": [
+      "callanan"
+     ]
+    },
+    {
+     "name": "Darren Gleeson",
+     "pts": 60,
+     "alt": [
+      "gleeson"
+     ]
+    },
+    {
+     "name": "David Herity",
+     "pts": 70,
+     "alt": [
+      "herity"
+     ]
+    },
+    {
+     "name": "Brian Hogan",
+     "pts": 75,
+     "alt": [
+      "hogan"
+     ]
+    },
+    {
+     "name": "Patrick Kelly",
+     "pts": 85,
+     "alt": [
+      "kelly",
+      "pa kelly"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name a jockey who was Irish champion jump jockey in a season ending from 2001 to 2025",
+   "answers": [
+    {
+     "name": "Ruby Walsh",
+     "pts": 10,
+     "alt": [
+      "walsh",
+      "ruby"
+     ]
+    },
+    {
+     "name": "Paul Townend",
+     "pts": 15,
+     "alt": [
+      "townend",
+      "paul townsend"
+     ]
+    },
+    {
+     "name": "Davy Russell",
+     "pts": 30,
+     "alt": [
+      "russell"
+     ]
+    },
+    {
+     "name": "Jack Kennedy",
+     "pts": 40,
+     "alt": [
+      "kennedy"
+     ]
+    },
+    {
+     "name": "Barry Geraghty",
+     "pts": 60,
+     "alt": [
+      "geraghty"
+     ]
+    },
+    {
+     "name": "Paul Carberry",
+     "pts": 75,
+     "alt": [
+      "carberry"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Golf",
+   "prompt": "Name a men's golfer who has been world number one, as Rory McIlroy has (official rankings, 1986 to 2025)",
+   "answers": [
+    {
+     "name": "Tiger Woods",
+     "pts": 10,
+     "alt": [
+      "woods",
+      "tiger"
+     ]
+    },
+    {
+     "name": "Rory McIlroy",
+     "pts": 10,
+     "alt": [
+      "mcilroy",
+      "rory"
+     ]
+    },
+    {
+     "name": "Scottie Scheffler",
+     "pts": 12,
+     "alt": [
+      "scheffler"
+     ]
+    },
+    {
+     "name": "Dustin Johnson",
+     "pts": 25,
+     "alt": [
+      "dj",
+      "johnson"
+     ]
+    },
+    {
+     "name": "Jon Rahm",
+     "pts": 25,
+     "alt": [
+      "rahm"
+     ]
+    },
+    {
+     "name": "Jordan Spieth",
+     "pts": 30,
+     "alt": [
+      "spieth"
+     ]
+    },
+    {
+     "name": "Brooks Koepka",
+     "pts": 35,
+     "alt": [
+      "koepka"
+     ]
+    },
+    {
+     "name": "Justin Rose",
+     "pts": 40,
+     "alt": [
+      "rose"
+     ]
+    },
+    {
+     "name": "Justin Thomas",
+     "pts": 40,
+     "alt": [
+      "jt",
+      "thomas"
+     ]
+    },
+    {
+     "name": "Greg Norman",
+     "pts": 40,
+     "alt": [
+      "norman",
+      "great white shark"
+     ]
+    },
+    {
+     "name": "Nick Faldo",
+     "pts": 40,
+     "alt": [
+      "faldo"
+     ]
+    },
+    {
+     "name": "Jason Day",
+     "pts": 45,
+     "alt": [
+      "day"
+     ]
+    },
+    {
+     "name": "Adam Scott",
+     "pts": 50,
+     "alt": [
+      "scott"
+     ]
+    },
+    {
+     "name": "Seve Ballesteros",
+     "pts": 50,
+     "alt": [
+      "seve",
+      "ballesteros"
+     ]
+    },
+    {
+     "name": "Luke Donald",
+     "pts": 50,
+     "alt": [
+      "donald"
+     ]
+    },
+    {
+     "name": "Lee Westwood",
+     "pts": 55,
+     "alt": [
+      "westwood"
+     ]
+    },
+    {
+     "name": "Ernie Els",
+     "pts": 60,
+     "alt": [
+      "els",
+      "big easy"
+     ]
+    },
+    {
+     "name": "Vijay Singh",
+     "pts": 60,
+     "alt": [
+      "singh",
+      "vijay"
+     ]
+    },
+    {
+     "name": "Martin Kaymer",
+     "pts": 65,
+     "alt": [
+      "kaymer"
+     ]
+    },
+    {
+     "name": "Bernhard Langer",
+     "pts": 75,
+     "alt": [
+      "langer"
+     ]
+    },
+    {
+     "name": "David Duval",
+     "pts": 75,
+     "alt": [
+      "duval"
+     ]
+    },
+    {
+     "name": "Fred Couples",
+     "pts": 80,
+     "alt": [
+      "couples",
+      "freddie couples"
+     ]
+    },
+    {
+     "name": "Ian Woosnam",
+     "pts": 85,
+     "alt": [
+      "woosnam",
+      "woosie"
+     ]
+    },
+    {
+     "name": "Nick Price",
+     "pts": 90,
+     "alt": [
+      "price"
+     ]
+    },
+    {
+     "name": "Tom Lehman",
+     "pts": 100,
+     "alt": [
+      "lehman"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a country that has been ranked number one in the men's World Rugby rankings (2003 to 2025)",
+   "answers": [
+    {
+     "name": "New Zealand",
+     "pts": 10,
+     "alt": [
+      "all blacks",
+      "nz"
+     ]
+    },
+    {
+     "name": "Ireland",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "South Africa",
+     "pts": 15,
+     "alt": [
+      "springboks",
+      "sa",
+      "boks"
+     ]
+    },
+    {
+     "name": "England",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "France",
+     "pts": 55,
+     "alt": [
+      "les bleus"
+     ]
+    },
+    {
+     "name": "Wales",
+     "pts": 75,
+     "alt": [
+      "cymru"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a goalkeeper who has played for the Republic of Ireland at a World Cup or European Championship (up to Euro 2024)",
+   "answers": [
+    {
+     "name": "Packie Bonner",
+     "pts": 15,
+     "alt": [
+      "bonner",
+      "pat bonner",
+      "packy bonner"
+     ]
+    },
+    {
+     "name": "Shay Given",
+     "pts": 15,
+     "alt": [
+      "given",
+      "shay"
+     ]
+    },
+    {
+     "name": "Darren Randolph",
+     "pts": 50,
+     "alt": [
+      "randolph"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Cricket",
+   "prompt": "Name a man who has scored a Test century for Ireland (up to 2025)",
+   "answers": [
+    {
+     "name": "Kevin O'Brien",
+     "pts": 20,
+     "alt": [
+      "kevin obrien",
+      "obrien",
+      "kob"
+     ]
+    },
+    {
+     "name": "Paul Stirling",
+     "pts": 30,
+     "alt": [
+      "stirling",
+      "paul sterling"
+     ]
+    },
+    {
+     "name": "Lorcan Tucker",
+     "pts": 60,
+     "alt": [
+      "tucker"
+     ]
+    },
+    {
+     "name": "Curtis Campher",
+     "pts": 75,
+     "alt": [
+      "campher"
+     ]
+    }
+   ]
+  }
+ ]
+}
