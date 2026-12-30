@@ -1,0 +1,476 @@
+{
+ "date": "2027-01-01",
+ "theme": "The 2010s",
+ "blurb": "New year, old decade: seven on the football of 2010 to 2019.",
+ "questions": [
+  {
+   "tag": "Premier League",
+   "prompt": "Name a club that won the Premier League from 2010-11 to 2019-20",
+   "answers": [
+    {
+     "name": "Manchester City",
+     "pts": 10,
+     "alt": [
+      "man city",
+      "city",
+      "mcfc"
+     ]
+    },
+    {
+     "name": "Liverpool",
+     "pts": 20,
+     "alt": [
+      "lfc"
+     ]
+    },
+    {
+     "name": "Chelsea",
+     "pts": 30,
+     "alt": [
+      "cfc"
+     ]
+    },
+    {
+     "name": "Leicester City",
+     "pts": 40,
+     "alt": [
+      "leicester",
+      "foxes"
+     ]
+    },
+    {
+     "name": "Manchester United",
+     "pts": 60,
+     "alt": [
+      "man utd",
+      "man united",
+      "united",
+      "mufc"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Premier League",
+   "prompt": "Name a player who won or shared the Premier League Golden Boot from 2010-11 to 2019-20",
+   "answers": [
+    {
+     "name": "Mohamed Salah",
+     "pts": 10,
+     "alt": [
+      "salah",
+      "mo salah"
+     ]
+    },
+    {
+     "name": "Harry Kane",
+     "pts": 15,
+     "alt": [
+      "kane"
+     ]
+    },
+    {
+     "name": "Jamie Vardy",
+     "pts": 30,
+     "alt": [
+      "vardy"
+     ]
+    },
+    {
+     "name": "Sergio Agüero",
+     "pts": 35,
+     "alt": [
+      "aguero",
+      "kun aguero"
+     ]
+    },
+    {
+     "name": "Luis Suárez",
+     "pts": 40,
+     "alt": [
+      "suarez"
+     ]
+    },
+    {
+     "name": "Robin van Persie",
+     "pts": 45,
+     "alt": [
+      "van persie",
+      "rvp"
+     ]
+    },
+    {
+     "name": "Sadio Mané",
+     "pts": 60,
+     "alt": [
+      "mane"
+     ]
+    },
+    {
+     "name": "Pierre-Emerick Aubameyang",
+     "pts": 70,
+     "alt": [
+      "aubameyang",
+      "auba"
+     ]
+    },
+    {
+     "name": "Carlos Tevez",
+     "pts": 85,
+     "alt": [
+      "tevez",
+      "carlos tévez"
+     ]
+    },
+    {
+     "name": "Dimitar Berbatov",
+     "pts": 100,
+     "alt": [
+      "berbatov",
+      "berba"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Premier League",
+   "prompt": "Name a winner of the PFA Players' Player of the Year award (men's) from 2010 to 2019",
+   "answers": [
+    {
+     "name": "Mohamed Salah",
+     "pts": 15,
+     "alt": [
+      "salah",
+      "mo salah"
+     ]
+    },
+    {
+     "name": "Virgil van Dijk",
+     "pts": 20,
+     "alt": [
+      "van dijk",
+      "vvd",
+      "virgil"
+     ]
+    },
+    {
+     "name": "Gareth Bale",
+     "pts": 25,
+     "alt": [
+      "bale"
+     ]
+    },
+    {
+     "name": "Luis Suárez",
+     "pts": 30,
+     "alt": [
+      "suarez"
+     ]
+    },
+    {
+     "name": "Eden Hazard",
+     "pts": 35,
+     "alt": [
+      "hazard"
+     ]
+    },
+    {
+     "name": "N'Golo Kanté",
+     "pts": 50,
+     "alt": [
+      "kante",
+      "ngolo kante"
+     ]
+    },
+    {
+     "name": "Riyad Mahrez",
+     "pts": 60,
+     "alt": [
+      "mahrez"
+     ]
+    },
+    {
+     "name": "Robin van Persie",
+     "pts": 75,
+     "alt": [
+      "van persie",
+      "rvp"
+     ]
+    },
+    {
+     "name": "Wayne Rooney",
+     "pts": 90,
+     "alt": [
+      "rooney"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "International",
+   "prompt": "Name a country that reached a men's World Cup semi-final in the 2010s (2010, 2014 or 2018)",
+   "answers": [
+    {
+     "name": "France",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Germany",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Spain",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Argentina",
+     "pts": 25,
+     "alt": []
+    },
+    {
+     "name": "Brazil",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "England",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Croatia",
+     "pts": 40,
+     "alt": []
+    },
+    {
+     "name": "Netherlands",
+     "pts": 50,
+     "alt": [
+      "holland",
+      "the netherlands"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "pts": 65,
+     "alt": []
+    },
+    {
+     "name": "Uruguay",
+     "pts": 90,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "International",
+   "prompt": "Name a country that beat England at a men's World Cup or Euros in the 2010s (shootouts count)",
+   "answers": [
+    {
+     "name": "Iceland",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Croatia",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Germany",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Italy",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "Uruguay",
+     "pts": 65,
+     "alt": []
+    },
+    {
+     "name": "Belgium",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "European",
+   "prompt": "Name a club that played in a Champions League final from 2010 to 2019",
+   "answers": [
+    {
+     "name": "Real Madrid",
+     "pts": 10,
+     "alt": [
+      "real",
+      "madrid"
+     ]
+    },
+    {
+     "name": "Liverpool",
+     "pts": 15,
+     "alt": [
+      "lfc"
+     ]
+    },
+    {
+     "name": "Barcelona",
+     "pts": 20,
+     "alt": [
+      "barca",
+      "fc barcelona"
+     ]
+    },
+    {
+     "name": "Tottenham Hotspur",
+     "pts": 30,
+     "alt": [
+      "spurs",
+      "tottenham"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "pts": 35,
+     "alt": [
+      "bayern",
+      "fc bayern",
+      "bayern munchen"
+     ]
+    },
+    {
+     "name": "Chelsea",
+     "pts": 40,
+     "alt": [
+      "cfc"
+     ]
+    },
+    {
+     "name": "Atlético Madrid",
+     "pts": 45,
+     "alt": [
+      "atletico",
+      "atleti"
+     ]
+    },
+    {
+     "name": "Manchester United",
+     "pts": 55,
+     "alt": [
+      "man utd",
+      "man united",
+      "united",
+      "mufc"
+     ]
+    },
+    {
+     "name": "Borussia Dortmund",
+     "pts": 60,
+     "alt": [
+      "dortmund",
+      "bvb"
+     ]
+    },
+    {
+     "name": "Juventus",
+     "pts": 70,
+     "alt": [
+      "juve"
+     ]
+    },
+    {
+     "name": "Inter Milan",
+     "pts": 90,
+     "alt": [
+      "inter",
+      "internazionale"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "European",
+   "prompt": "Name a club that lost a Europa League final from 2010 to 2019",
+   "answers": [
+    {
+     "name": "Arsenal",
+     "pts": 15,
+     "alt": [
+      "gunners",
+      "afc"
+     ]
+    },
+    {
+     "name": "Liverpool",
+     "pts": 25,
+     "alt": [
+      "lfc"
+     ]
+    },
+    {
+     "name": "Ajax",
+     "pts": 35,
+     "alt": [
+      "afc ajax"
+     ]
+    },
+    {
+     "name": "Fulham",
+     "pts": 40,
+     "alt": [
+      "ffc"
+     ]
+    },
+    {
+     "name": "Benfica",
+     "pts": 50,
+     "alt": [
+      "sl benfica"
+     ]
+    },
+    {
+     "name": "Marseille",
+     "pts": 65,
+     "alt": [
+      "olympique marseille",
+      "olympique de marseille",
+      "om"
+     ]
+    },
+    {
+     "name": "Athletic Bilbao",
+     "pts": 75,
+     "alt": [
+      "athletic club",
+      "bilbao",
+      "athletic"
+     ]
+    },
+    {
+     "name": "Braga",
+     "pts": 90,
+     "alt": [
+      "sc braga",
+      "sporting braga"
+     ]
+    },
+    {
+     "name": "Dnipro",
+     "pts": 100,
+     "alt": [
+      "dnipro dnipropetrovsk",
+      "dnipropetrovsk",
+      "fc dnipro"
+     ]
+    }
+   ]
+  }
+ ]
+}
