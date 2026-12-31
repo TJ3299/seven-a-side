@@ -1,0 +1,339 @@
+{
+ "date": "2027-01-02",
+ "theme": "Second helpings",
+ "blurb": "It's the second of the month, so today is all about runners-up, doubles and doing it twice.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a county beaten in an All-Ireland senior hurling final from 2016 to 2025",
+   "answers": [
+    {
+     "name": "Kilkenny",
+     "pts": 15,
+     "alt": [
+      "the cats"
+     ]
+    },
+    {
+     "name": "Cork",
+     "pts": 15,
+     "alt": [
+      "the rebels"
+     ]
+    },
+    {
+     "name": "Waterford",
+     "pts": 35,
+     "alt": [
+      "the deise",
+      "deise"
+     ]
+    },
+    {
+     "name": "Galway",
+     "pts": 50,
+     "alt": [
+      "the tribesmen"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a second row who started for Ireland in a Grand Slam-clinching win in 2009, 2018 or 2023",
+   "answers": [
+    {
+     "name": "Paul O'Connell",
+     "pts": 10,
+     "alt": [
+      "paul o connell",
+      "paulie",
+      "o connell",
+      "oconnell"
+     ]
+    },
+    {
+     "name": "James Ryan",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Donncha O'Callaghan",
+     "pts": 40,
+     "alt": [
+      "donncha o callaghan",
+      "o callaghan",
+      "ocallaghan"
+     ]
+    },
+    {
+     "name": "Iain Henderson",
+     "pts": 60,
+     "alt": [
+      "ian henderson"
+     ]
+    },
+    {
+     "name": "Ryan Baird",
+     "pts": 80,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name a horse that finished second in the Cheltenham Gold Cup from 2015 to 2025",
+   "answers": [
+    {
+     "name": "Galopin Des Champs",
+     "pts": 20,
+     "alt": [
+      "galopin"
+     ]
+    },
+    {
+     "name": "A Plus Tard",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Minella Indo",
+     "pts": 35,
+     "alt": []
+    },
+    {
+     "name": "Djakadam",
+     "pts": 45,
+     "alt": []
+    },
+    {
+     "name": "Bravemansgame",
+     "pts": 50,
+     "alt": [
+      "brave mans game"
+     ]
+    },
+    {
+     "name": "Gerri Colombe",
+     "pts": 55,
+     "alt": [
+      "gerry colombe"
+     ]
+    },
+    {
+     "name": "Might Bite",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Santini",
+     "pts": 65,
+     "alt": []
+    },
+    {
+     "name": "Anibale Fly",
+     "pts": 85,
+     "alt": []
+    },
+    {
+     "name": "Minella Rocco",
+     "pts": 90,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Golf",
+   "prompt": "Name a golfer who finished second, or tied second, when a player from the island of Ireland won a men's major (2007 to 2025)",
+   "answers": [
+    {
+     "name": "Sergio Garcia",
+     "pts": 15,
+     "alt": [
+      "garcia"
+     ]
+    },
+    {
+     "name": "Justin Rose",
+     "pts": 20,
+     "alt": [
+      "rose"
+     ]
+    },
+    {
+     "name": "Phil Mickelson",
+     "pts": 35,
+     "alt": [
+      "mickelson",
+      "lefty"
+     ]
+    },
+    {
+     "name": "Tommy Fleetwood",
+     "pts": 35,
+     "alt": [
+      "fleetwood"
+     ]
+    },
+    {
+     "name": "Rickie Fowler",
+     "pts": 45,
+     "alt": [
+      "ricky fowler"
+     ]
+    },
+    {
+     "name": "Ian Poulter",
+     "pts": 50,
+     "alt": [
+      "poulter"
+     ]
+    },
+    {
+     "name": "Dustin Johnson",
+     "pts": 55,
+     "alt": [
+      "dj"
+     ]
+    },
+    {
+     "name": "Jason Day",
+     "pts": 60,
+     "alt": []
+    },
+    {
+     "name": "Ben Curtis",
+     "pts": 85,
+     "alt": []
+    },
+    {
+     "name": "Gregory Havret",
+     "pts": 90,
+     "alt": [
+      "havret"
+     ]
+    },
+    {
+     "name": "David Lynn",
+     "pts": 95,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a club that has won the League of Ireland and FAI Cup double in the same season (seasons ending 2000 to 2025)",
+   "answers": [
+    {
+     "name": "Dundalk",
+     "pts": 15,
+     "alt": [
+      "dundalk fc"
+     ]
+    },
+    {
+     "name": "Shamrock Rovers",
+     "pts": 20,
+     "alt": [
+      "rovers",
+      "hoops"
+     ]
+    },
+    {
+     "name": "Cork City",
+     "pts": 35,
+     "alt": [
+      "cork"
+     ]
+    },
+    {
+     "name": "Bohemians",
+     "pts": 50,
+     "alt": [
+      "bohs"
+     ]
+    },
+    {
+     "name": "Shelbourne",
+     "pts": 70,
+     "alt": [
+      "shels"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Boxing",
+   "prompt": "Name a boxer from the island of Ireland who won WBA, WBC, IBF or WBO world titles at two different weights (1990 to 2025)",
+   "answers": [
+    {
+     "name": "Katie Taylor",
+     "pts": 10,
+     "alt": [
+      "taylor"
+     ]
+    },
+    {
+     "name": "Carl Frampton",
+     "pts": 30,
+     "alt": [
+      "frampton",
+      "the jackal"
+     ]
+    },
+    {
+     "name": "Steve Collins",
+     "pts": 50,
+     "alt": [
+      "collins",
+      "celtic warrior"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Olympics",
+   "prompt": "Name an athlete who has won medals for Ireland at two or more different Olympic Games (up to Paris 2024)",
+   "answers": [
+    {
+     "name": "Paul O'Donovan",
+     "pts": 15,
+     "alt": [
+      "paul o donovan",
+      "o donovan",
+      "odonovan"
+     ]
+    },
+    {
+     "name": "Kellie Harrington",
+     "pts": 20,
+     "alt": [
+      "kelly harrington"
+     ]
+    },
+    {
+     "name": "Fintan McCarthy",
+     "pts": 35,
+     "alt": [
+      "fintan mc carthy"
+     ]
+    },
+    {
+     "name": "Paddy Barnes",
+     "pts": 50,
+     "alt": []
+    },
+    {
+     "name": "Pat O'Callaghan",
+     "pts": 90,
+     "alt": [
+      "pat o callaghan",
+      "dr pat o callaghan",
+      "o callaghan",
+      "ocallaghan"
+     ]
+    }
+   ]
+  }
+ ]
+}
