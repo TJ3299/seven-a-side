@@ -1,0 +1,453 @@
+{
+ "date": "2027-01-02",
+ "theme": "Blue Moon",
+ "blurb": "Seven on Manchester City: the goals, the cups and the lads who passed through.",
+ "questions": [
+  {
+   "tag": "Premier League",
+   "prompt": "Name a player who scored 50 or more Premier League goals for Manchester City (up to 2024-25)",
+   "answers": [
+    {
+     "name": "Sergio Agüero",
+     "pts": 10,
+     "alt": [
+      "aguero",
+      "kun aguero",
+      "kun"
+     ]
+    },
+    {
+     "name": "Erling Haaland",
+     "pts": 10,
+     "alt": [
+      "haaland"
+     ]
+    },
+    {
+     "name": "Raheem Sterling",
+     "pts": 25,
+     "alt": [
+      "sterling"
+     ]
+    },
+    {
+     "name": "Kevin De Bruyne",
+     "pts": 20,
+     "alt": [
+      "de bruyne",
+      "kdb"
+     ]
+    },
+    {
+     "name": "Phil Foden",
+     "pts": 35,
+     "alt": [
+      "foden"
+     ]
+    },
+    {
+     "name": "David Silva",
+     "pts": 45,
+     "alt": [
+      "silva"
+     ]
+    },
+    {
+     "name": "Yaya Touré",
+     "pts": 50,
+     "alt": [
+      "toure",
+      "yaya"
+     ]
+    },
+    {
+     "name": "Carlos Tevez",
+     "pts": 55,
+     "alt": [
+      "tevez"
+     ]
+    },
+    {
+     "name": "Gabriel Jesus",
+     "pts": 70,
+     "alt": [
+      "jesus"
+     ]
+    },
+    {
+     "name": "Edin Džeko",
+     "pts": 80,
+     "alt": [
+      "dzeko"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "International",
+   "prompt": "Name a Manchester City player in England's squad at the 2022 World Cup",
+   "answers": [
+    {
+     "name": "Phil Foden",
+     "pts": 10,
+     "alt": [
+      "foden"
+     ]
+    },
+    {
+     "name": "Jack Grealish",
+     "pts": 20,
+     "alt": [
+      "grealish"
+     ]
+    },
+    {
+     "name": "John Stones",
+     "pts": 30,
+     "alt": [
+      "stones"
+     ]
+    },
+    {
+     "name": "Kyle Walker",
+     "pts": 35,
+     "alt": [
+      "walker"
+     ]
+    },
+    {
+     "name": "Kalvin Phillips",
+     "pts": 80,
+     "alt": [
+      "phillips",
+      "calvin phillips"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "European",
+   "prompt": "Name a club Manchester City faced on the way to winning the 2022-23 Champions League (group stage included)",
+   "answers": [
+    {
+     "name": "Inter Milan",
+     "pts": 10,
+     "alt": [
+      "inter",
+      "internazionale"
+     ]
+    },
+    {
+     "name": "Real Madrid",
+     "pts": 15,
+     "alt": [
+      "madrid",
+      "real"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "pts": 30,
+     "alt": [
+      "bayern",
+      "bayern munchen"
+     ]
+    },
+    {
+     "name": "RB Leipzig",
+     "pts": 50,
+     "alt": [
+      "leipzig",
+      "red bull leipzig"
+     ]
+    },
+    {
+     "name": "Borussia Dortmund",
+     "pts": 55,
+     "alt": [
+      "dortmund",
+      "bvb"
+     ]
+    },
+    {
+     "name": "Sevilla",
+     "pts": 80,
+     "alt": [
+      "sevilla fc",
+      "seville"
+     ]
+    },
+    {
+     "name": "FC Copenhagen",
+     "pts": 90,
+     "alt": [
+      "copenhagen",
+      "kobenhavn",
+      "fc kobenhavn"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Premier League",
+   "prompt": "Name a club Joe Hart played for at senior level",
+   "answers": [
+    {
+     "name": "Manchester City",
+     "pts": 10,
+     "alt": [
+      "man city",
+      "mcfc"
+     ]
+    },
+    {
+     "name": "Celtic",
+     "pts": 20,
+     "alt": [
+      "glasgow celtic"
+     ]
+    },
+    {
+     "name": "Burnley",
+     "pts": 40,
+     "alt": [
+      "burnley fc"
+     ]
+    },
+    {
+     "name": "West Ham United",
+     "pts": 35,
+     "alt": [
+      "west ham",
+      "hammers"
+     ]
+    },
+    {
+     "name": "Tottenham Hotspur",
+     "pts": 45,
+     "alt": [
+      "spurs",
+      "tottenham"
+     ]
+    },
+    {
+     "name": "Torino",
+     "pts": 50,
+     "alt": [
+      "turin"
+     ]
+    },
+    {
+     "name": "Birmingham City",
+     "pts": 60,
+     "alt": [
+      "birmingham",
+      "brum"
+     ]
+    },
+    {
+     "name": "Shrewsbury Town",
+     "pts": 70,
+     "alt": [
+      "shrewsbury"
+     ]
+    },
+    {
+     "name": "Blackpool",
+     "pts": 90,
+     "alt": [
+      "blackpool fc"
+     ]
+    },
+    {
+     "name": "Tranmere Rovers",
+     "pts": 100,
+     "alt": [
+      "tranmere"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "International",
+   "prompt": "Name a player who won the World Cup (1998 to 2022) and also played for Manchester City, before or after (up to 2024-25)",
+   "answers": [
+    {
+     "name": "Julián Álvarez",
+     "pts": 10,
+     "alt": [
+      "alvarez"
+     ]
+    },
+    {
+     "name": "David Silva",
+     "pts": 20,
+     "alt": [
+      "silva"
+     ]
+    },
+    {
+     "name": "Patrick Vieira",
+     "pts": 40,
+     "alt": [
+      "vieira"
+     ]
+    },
+    {
+     "name": "Benjamin Mendy",
+     "pts": 45,
+     "alt": [
+      "mendy"
+     ]
+    },
+    {
+     "name": "Nicolás Otamendi",
+     "pts": 50,
+     "alt": [
+      "otamendi"
+     ]
+    },
+    {
+     "name": "Jesús Navas",
+     "pts": 70,
+     "alt": [
+      "navas"
+     ]
+    },
+    {
+     "name": "Jérôme Boateng",
+     "pts": 90,
+     "alt": [
+      "boateng"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "European",
+   "prompt": "Name a club Edin Džeko played for at senior level (up to 2024-25)",
+   "answers": [
+    {
+     "name": "Manchester City",
+     "pts": 10,
+     "alt": [
+      "man city",
+      "mcfc"
+     ]
+    },
+    {
+     "name": "Roma",
+     "pts": 20,
+     "alt": [
+      "as roma"
+     ]
+    },
+    {
+     "name": "Inter Milan",
+     "pts": 25,
+     "alt": [
+      "inter",
+      "internazionale"
+     ]
+    },
+    {
+     "name": "Wolfsburg",
+     "pts": 35,
+     "alt": [
+      "vfl wolfsburg"
+     ]
+    },
+    {
+     "name": "Fenerbahçe",
+     "pts": 45,
+     "alt": [
+      "fenerbahce",
+      "fener"
+     ]
+    },
+    {
+     "name": "Željezničar",
+     "pts": 85,
+     "alt": [
+      "zeljeznicar",
+      "zeljeznicar sarajevo",
+      "fk zeljeznicar"
+     ]
+    },
+    {
+     "name": "Teplice",
+     "pts": 90,
+     "alt": [
+      "fk teplice"
+     ]
+    },
+    {
+     "name": "Ústí nad Labem",
+     "pts": 100,
+     "alt": [
+      "usti nad labem",
+      "usti"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Premier League",
+   "prompt": "Name a club Manchester City beat in an FA Cup final (up to 2025)",
+   "answers": [
+    {
+     "name": "Manchester United",
+     "pts": 10,
+     "alt": [
+      "man utd",
+      "man united",
+      "united",
+      "mufc"
+     ]
+    },
+    {
+     "name": "Watford",
+     "pts": 20,
+     "alt": [
+      "watford fc"
+     ]
+    },
+    {
+     "name": "Stoke City",
+     "pts": 30,
+     "alt": [
+      "stoke"
+     ]
+    },
+    {
+     "name": "Leicester City",
+     "pts": 65,
+     "alt": [
+      "leicester"
+     ]
+    },
+    {
+     "name": "Birmingham City",
+     "pts": 80,
+     "alt": [
+      "birmingham"
+     ]
+    },
+    {
+     "name": "Portsmouth",
+     "pts": 90,
+     "alt": [
+      "pompey"
+     ]
+    },
+    {
+     "name": "Bolton Wanderers",
+     "pts": 95,
+     "alt": [
+      "bolton"
+     ]
+    }
+   ]
+  }
+ ]
+}
