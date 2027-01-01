@@ -1,0 +1,485 @@
+{
+ "date": "2027-01-03",
+ "theme": "From the spot",
+ "blurb": "Seven on penalties: the shootout heroes, the heartbreak and the long walk from halfway.",
+ "questions": [
+  {
+   "tag": "International",
+   "prompt": "Name an England player who failed to score in a penalty shootout at a World Cup or Euros (1990 to 2024)",
+   "answers": [
+    {
+     "name": "Gareth Southgate",
+     "pts": 10,
+     "alt": [
+      "southgate"
+     ]
+    },
+    {
+     "name": "Marcus Rashford",
+     "pts": 15,
+     "alt": [
+      "rashford"
+     ]
+    },
+    {
+     "name": "Bukayo Saka",
+     "pts": 15,
+     "alt": [
+      "saka"
+     ]
+    },
+    {
+     "name": "Jadon Sancho",
+     "pts": 20,
+     "alt": [
+      "sancho"
+     ]
+    },
+    {
+     "name": "Chris Waddle",
+     "pts": 25,
+     "alt": [
+      "waddle"
+     ]
+    },
+    {
+     "name": "Stuart Pearce",
+     "pts": 30,
+     "alt": [
+      "pearce",
+      "psycho"
+     ]
+    },
+    {
+     "name": "David Beckham",
+     "pts": 25,
+     "alt": [
+      "beckham",
+      "becks"
+     ]
+    },
+    {
+     "name": "Steven Gerrard",
+     "pts": 45,
+     "alt": [
+      "gerrard",
+      "stevie g"
+     ]
+    },
+    {
+     "name": "Frank Lampard",
+     "pts": 45,
+     "alt": [
+      "lampard"
+     ]
+    },
+    {
+     "name": "David Batty",
+     "pts": 50,
+     "alt": [
+      "batty"
+     ]
+    },
+    {
+     "name": "Jamie Carragher",
+     "pts": 60,
+     "alt": [
+      "carragher",
+      "carra"
+     ]
+    },
+    {
+     "name": "Darius Vassell",
+     "pts": 65,
+     "alt": [
+      "vassell"
+     ]
+    },
+    {
+     "name": "Paul Ince",
+     "pts": 70,
+     "alt": [
+      "ince"
+     ]
+    },
+    {
+     "name": "Ashley Young",
+     "pts": 75,
+     "alt": [
+      "young"
+     ]
+    },
+    {
+     "name": "Ashley Cole",
+     "pts": 80,
+     "alt": [
+      "cole"
+     ]
+    },
+    {
+     "name": "Jordan Henderson",
+     "pts": 90,
+     "alt": [
+      "henderson",
+      "hendo"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "European",
+   "prompt": "Name a club that won a European Cup or Champions League final on penalties (up to 2025)",
+   "answers": [
+    {
+     "name": "Liverpool",
+     "pts": 10,
+     "alt": [
+      "lfc"
+     ]
+    },
+    {
+     "name": "Chelsea",
+     "pts": 15,
+     "alt": [
+      "cfc"
+     ]
+    },
+    {
+     "name": "Manchester United",
+     "pts": 20,
+     "alt": [
+      "man utd",
+      "man united",
+      "united"
+     ]
+    },
+    {
+     "name": "Real Madrid",
+     "pts": 30,
+     "alt": [
+      "madrid"
+     ]
+    },
+    {
+     "name": "Bayern Munich",
+     "pts": 45,
+     "alt": [
+      "bayern",
+      "fc bayern"
+     ]
+    },
+    {
+     "name": "AC Milan",
+     "pts": 45,
+     "alt": [
+      "milan"
+     ]
+    },
+    {
+     "name": "Juventus",
+     "pts": 60,
+     "alt": [
+      "juve"
+     ]
+    },
+    {
+     "name": "Steaua Bucharest",
+     "pts": 75,
+     "alt": [
+      "steaua",
+      "steaua bucuresti",
+      "fcsb"
+     ]
+    },
+    {
+     "name": "Red Star Belgrade",
+     "pts": 85,
+     "alt": [
+      "red star",
+      "crvena zvezda"
+     ]
+    },
+    {
+     "name": "PSV Eindhoven",
+     "pts": 90,
+     "alt": [
+      "psv"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Premier League",
+   "prompt": "Name a club that lost an FA Cup or League Cup final on penalties (up to 2025)",
+   "answers": [
+    {
+     "name": "Chelsea",
+     "pts": 15,
+     "alt": [
+      "cfc"
+     ]
+    },
+    {
+     "name": "Manchester United",
+     "pts": 30,
+     "alt": [
+      "man utd",
+      "man united",
+      "united"
+     ]
+    },
+    {
+     "name": "West Ham United",
+     "pts": 35,
+     "alt": [
+      "west ham",
+      "hammers"
+     ]
+    },
+    {
+     "name": "Liverpool",
+     "pts": 50,
+     "alt": [
+      "lfc"
+     ]
+    },
+    {
+     "name": "Tottenham Hotspur",
+     "pts": 55,
+     "alt": [
+      "tottenham",
+      "spurs"
+     ]
+    },
+    {
+     "name": "Cardiff City",
+     "pts": 65,
+     "alt": [
+      "cardiff"
+     ]
+    },
+    {
+     "name": "Birmingham City",
+     "pts": 85,
+     "alt": [
+      "birmingham"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "International",
+   "prompt": "Name a country England faced in a penalty shootout at a World Cup or Euros (up to Euro 2024)",
+   "answers": [
+    {
+     "name": "Germany",
+     "pts": 10,
+     "alt": [
+      "west germany",
+      "deutschland"
+     ]
+    },
+    {
+     "name": "Italy",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Portugal",
+     "pts": 20,
+     "alt": []
+    },
+    {
+     "name": "Argentina",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Colombia",
+     "pts": 40,
+     "alt": [
+      "columbia"
+     ]
+    },
+    {
+     "name": "Switzerland",
+     "pts": 55,
+     "alt": [
+      "swiss"
+     ]
+    },
+    {
+     "name": "Spain",
+     "pts": 85,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Premier League",
+   "prompt": "Name a club penalty specialist Ivan Toney played for, loans included (up to 2024-25)",
+   "answers": [
+    {
+     "name": "Brentford",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Newcastle United",
+     "pts": 25,
+     "alt": [
+      "newcastle"
+     ]
+    },
+    {
+     "name": "Al-Ahli",
+     "pts": 30,
+     "alt": [
+      "al ahli",
+      "al ahli saudi"
+     ]
+    },
+    {
+     "name": "Peterborough United",
+     "pts": 35,
+     "alt": [
+      "peterborough",
+      "posh"
+     ]
+    },
+    {
+     "name": "Northampton Town",
+     "pts": 65,
+     "alt": [
+      "northampton",
+      "cobblers"
+     ]
+    },
+    {
+     "name": "Wigan Athletic",
+     "pts": 80,
+     "alt": [
+      "wigan"
+     ]
+    },
+    {
+     "name": "Scunthorpe United",
+     "pts": 85,
+     "alt": [
+      "scunthorpe"
+     ]
+    },
+    {
+     "name": "Shrewsbury Town",
+     "pts": 90,
+     "alt": [
+      "shrewsbury"
+     ]
+    },
+    {
+     "name": "Barnsley",
+     "pts": 90,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "European",
+   "prompt": "Name a club that won a UEFA Cup or Europa League final on penalties (up to 2025)",
+   "answers": [
+    {
+     "name": "Sevilla",
+     "pts": 15,
+     "alt": [
+      "seville"
+     ]
+    },
+    {
+     "name": "Villarreal",
+     "pts": 25,
+     "alt": [
+      "yellow submarine"
+     ]
+    },
+    {
+     "name": "Eintracht Frankfurt",
+     "pts": 40,
+     "alt": [
+      "frankfurt",
+      "eintracht"
+     ]
+    },
+    {
+     "name": "Galatasaray",
+     "pts": 60,
+     "alt": [
+      "gala"
+     ]
+    },
+    {
+     "name": "Tottenham Hotspur",
+     "pts": 65,
+     "alt": [
+      "tottenham",
+      "spurs"
+     ]
+    },
+    {
+     "name": "Schalke 04",
+     "pts": 85,
+     "alt": [
+      "schalke"
+     ]
+    },
+    {
+     "name": "Bayer Leverkusen",
+     "pts": 90,
+     "alt": [
+      "leverkusen"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "International",
+   "prompt": "Name an Italy player who scored in the shootout that won the 2006 World Cup final",
+   "answers": [
+    {
+     "name": "Andrea Pirlo",
+     "pts": 20,
+     "alt": [
+      "pirlo"
+     ]
+    },
+    {
+     "name": "Fabio Grosso",
+     "pts": 30,
+     "alt": [
+      "grosso"
+     ]
+    },
+    {
+     "name": "Alessandro Del Piero",
+     "pts": 40,
+     "alt": [
+      "del piero"
+     ]
+    },
+    {
+     "name": "Marco Materazzi",
+     "pts": 55,
+     "alt": [
+      "materazzi"
+     ]
+    },
+    {
+     "name": "Daniele De Rossi",
+     "pts": 80,
+     "alt": [
+      "de rossi"
+     ]
+    }
+   ]
+  }
+ ]
+}
