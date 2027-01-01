@@ -1,0 +1,317 @@
+{
+ "date": "2027-01-03",
+ "theme": "Magic number three",
+ "blurb": "Third of the month, so everything today comes in threes: hat-tricks, Triple Crowns and three-figure caps.",
+ "questions": [
+  {
+   "tag": "GAA",
+   "prompt": "Name a county that has won exactly three All-Ireland senior football titles (up to 2025)",
+   "answers": [
+    {
+     "name": "Mayo",
+     "pts": 15,
+     "alt": []
+    },
+    {
+     "name": "Offaly",
+     "pts": 25,
+     "alt": [
+      "the faithful"
+     ]
+    },
+    {
+     "name": "Louth",
+     "pts": 50,
+     "alt": [
+      "the wee county"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Rugby",
+   "prompt": "Name a year since 2000 in which Ireland won the men's Triple Crown (up to 2025)",
+   "answers": [
+    {
+     "name": "2009",
+     "pts": 15,
+     "alt": [
+      "09"
+     ]
+    },
+    {
+     "name": "2018",
+     "pts": 15,
+     "alt": [
+      "18"
+     ]
+    },
+    {
+     "name": "2023",
+     "pts": 15,
+     "alt": [
+      "23"
+     ]
+    },
+    {
+     "name": "2025",
+     "pts": 25,
+     "alt": [
+      "25"
+     ]
+    },
+    {
+     "name": "2022",
+     "pts": 35,
+     "alt": [
+      "22"
+     ]
+    },
+    {
+     "name": "2004",
+     "pts": 45,
+     "alt": [
+      "04"
+     ]
+    },
+    {
+     "name": "2006",
+     "pts": 55,
+     "alt": [
+      "06"
+     ]
+    },
+    {
+     "name": "2007",
+     "pts": 55,
+     "alt": [
+      "07"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Racing",
+   "prompt": "Name a horse that has won the Cheltenham Gold Cup three or more times (up to 2025)",
+   "answers": [
+    {
+     "name": "Arkle",
+     "pts": 10,
+     "alt": []
+    },
+    {
+     "name": "Best Mate",
+     "pts": 25,
+     "alt": []
+    },
+    {
+     "name": "Golden Miller",
+     "pts": 55,
+     "alt": []
+    },
+    {
+     "name": "Cottage Rake",
+     "pts": 80,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Soccer",
+   "prompt": "Name a man who has won 100 or more caps for the Republic of Ireland (up to 2025)",
+   "answers": [
+    {
+     "name": "Robbie Keane",
+     "pts": 10,
+     "alt": [
+      "keane"
+     ]
+    },
+    {
+     "name": "Shay Given",
+     "pts": 15,
+     "alt": [
+      "given"
+     ]
+    },
+    {
+     "name": "John O'Shea",
+     "pts": 35,
+     "alt": [
+      "o shea",
+      "oshea",
+      "john oshea"
+     ]
+    },
+    {
+     "name": "Damien Duff",
+     "pts": 40,
+     "alt": [
+      "duff",
+      "duffer"
+     ]
+    },
+    {
+     "name": "Kevin Kilbane",
+     "pts": 50,
+     "alt": [
+      "kilbane"
+     ]
+    },
+    {
+     "name": "Steve Staunton",
+     "pts": 65,
+     "alt": [
+      "staunton",
+      "stan",
+      "stephen staunton"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Snooker",
+   "prompt": "Name a player who has won all three Triple Crown events (World Championship, UK Championship and Masters) in his career (up to 2025)",
+   "answers": [
+    {
+     "name": "Ronnie O'Sullivan",
+     "pts": 10,
+     "alt": [
+      "ronnie",
+      "o sullivan",
+      "osullivan",
+      "ronnie osullivan",
+      "the rocket"
+     ]
+    },
+    {
+     "name": "Stephen Hendry",
+     "pts": 15,
+     "alt": [
+      "hendry"
+     ]
+    },
+    {
+     "name": "Steve Davis",
+     "pts": 20,
+     "alt": [
+      "davis"
+     ]
+    },
+    {
+     "name": "John Higgins",
+     "pts": 30,
+     "alt": []
+    },
+    {
+     "name": "Mark Selby",
+     "pts": 30,
+     "alt": [
+      "selby"
+     ]
+    },
+    {
+     "name": "Judd Trump",
+     "pts": 30,
+     "alt": [
+      "trump"
+     ]
+    },
+    {
+     "name": "Mark Williams",
+     "pts": 35,
+     "alt": [
+      "williams"
+     ]
+    },
+    {
+     "name": "Alex Higgins",
+     "pts": 40,
+     "alt": [
+      "hurricane higgins",
+      "the hurricane"
+     ]
+    },
+    {
+     "name": "Neil Robertson",
+     "pts": 45,
+     "alt": [
+      "robertson"
+     ]
+    },
+    {
+     "name": "Shaun Murphy",
+     "pts": 55,
+     "alt": [
+      "murphy",
+      "sean murphy"
+     ]
+    },
+    {
+     "name": "Terry Griffiths",
+     "pts": 85,
+     "alt": [
+      "griffiths"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Olympics",
+   "prompt": "Name one of the three phases of Olympic eventing, the equestrian sport",
+   "answers": [
+    {
+     "name": "Show jumping",
+     "pts": 15,
+     "alt": [
+      "showjumping",
+      "jumping"
+     ]
+    },
+    {
+     "name": "Cross-country",
+     "pts": 20,
+     "alt": [
+      "cross country",
+      "crosscountry",
+      "xc"
+     ]
+    },
+    {
+     "name": "Dressage",
+     "pts": 20,
+     "alt": []
+    }
+   ]
+  },
+  {
+   "tag": "Cycling",
+   "prompt": "Name a man who has won the Giro d'Italia, Tour de France and World Championship road race in the same year (up to 2025)",
+   "answers": [
+    {
+     "name": "Stephen Roche",
+     "pts": 15,
+     "alt": [
+      "roche"
+     ]
+    },
+    {
+     "name": "Tadej Pogacar",
+     "pts": 30,
+     "alt": [
+      "pogacar",
+      "pogi"
+     ]
+    },
+    {
+     "name": "Eddy Merckx",
+     "pts": 40,
+     "alt": [
+      "merckx",
+      "eddie merckx"
+     ]
+    }
+   ]
+  }
+ ]
+}
